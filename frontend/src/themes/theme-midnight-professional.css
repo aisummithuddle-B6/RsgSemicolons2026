@@ -1,0 +1,31 @@
+:root[data-theme="midnight-professional"] {
+  --font-family-base: "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-family-heading: "Segoe UI", Tahoma, Arial, sans-serif;
+  --color-text: #e5eef8;
+  --color-text-muted: #9cb0c7;
+  --color-text-subtle: #b4c3d7;
+  --color-accent: #3fb2ff;
+  --color-accent-strong: #1d8dd8;
+  --color-on-accent: #071420;
+  --color-danger: #ff7b7b;
+  --color-surface: #102031;
+  --color-surface-alt: #14283d;
+  --color-surface-overlay: rgba(16, 32, 49, 0.9);
+  --color-surface-overlay-strong: rgba(20, 40, 61, 0.9);
+  --color-page: #0a1521;
+  --color-border: #28435e;
+  --color-border-strong: #355474;
+  --color-divider: #1e344d;
+  --color-chip-bg: #133b59;
+  --color-chip-text: #8fd4ff;
+  --color-selected: #12344f;
+  --color-nav-hover: #12324b;
+  --gradient-app:
+    radial-gradient(circle at top left, rgba(63, 178, 255, 0.18), transparent 28%),
+    linear-gradient(180deg, #102031 0%, #0a1521 100%);
+  --gradient-login:
+    radial-gradient(circle at top left, rgba(63, 178, 255, 0.22), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(31, 83, 125, 0.24), transparent 24%),
+    linear-gradient(180deg, #102031 0%, #08121b 100%);
+  --shadow-panel: 0 20px 44px rgba(0, 0, 0, 0.24);
+}

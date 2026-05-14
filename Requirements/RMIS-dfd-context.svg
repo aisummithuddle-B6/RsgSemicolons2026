@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">RMIS Data Flow Diagram - Context</title>
+  <desc id="desc">Context-level data flow diagram for the RMIS system showing external entities and major data exchanges.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f2e8"/>
+      <stop offset="100%" stop-color="#e2edf1"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#345863"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #173038; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #506971; }
+      .entity { fill: #ffffff; stroke: #6f8f98; stroke-width: 2; rx: 18; }
+      .process { fill: #dbecef; stroke: #557983; stroke-width: 2.5; rx: 28; }
+      .line { stroke: #345863; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .label { font-size: 13px; fill: #3d565e; }
+      .box-title { font-size: 18px; font-weight: 700; }
+      .body { font-size: 14px; fill: #425a62; }
+    </style>
+  </defs>
+  <rect width="1600" height="980" fill="url(#bg)"/>
+  <text x="60" y="58" class="title">RMIS Data Flow Diagram - Context Level</text>
+  <text x="60" y="86" class="subtitle">External actors and data exchanged with the RMIS platform</text>
+
+  <rect x="90" y="180" width="250" height="110" class="entity"/>
+  <text x="112" y="216" class="box-title">Client Users</text>
+  <text x="112" y="242" class="body">Risk managers, adjusters,</text>
+  <text x="112" y="262" class="body">safety and compliance teams</text>
+
+  <rect x="90" y="380" width="250" height="110" class="entity"/>
+  <text x="112" y="416" class="box-title">Source Systems</text>
+  <text x="112" y="442" class="body">Carrier, TPA, HR, finance,</text>
+  <text x="112" y="462" class="body">policy and reference systems</text>
+
+  <rect x="90" y="580" width="250" height="110" class="entity"/>
+  <text x="112" y="616" class="box-title">File/Input Channels</text>
+  <text x="112" y="642" class="body">Email, portal, FTP/SFTP,</text>
+  <text x="112" y="662" class="body">API and shared file drops</text>
+
+  <rect x="1260" y="180" width="250" height="110" class="entity"/>
+  <text x="1282" y="216" class="box-title">Regulatory Bodies</text>
+  <text x="1282" y="242" class="body">OSHA and other compliance</text>
+  <text x="1282" y="262" class="body">or reporting destinations</text>
+
+  <rect x="1260" y="380" width="250" height="110" class="entity"/>
+  <text x="1282" y="416" class="box-title">Executives and Analysts</text>
+  <text x="1282" y="442" class="body">Dashboard, KPI and report</text>
+  <text x="1282" y="462" class="body">consumers</text>
+
+  <rect x="1260" y="580" width="250" height="110" class="entity"/>
+  <text x="1282" y="616" class="box-title">Client Admins</text>
+  <text x="1282" y="642" class="body">Tenant config, template,</text>
+  <text x="1282" y="662" class="body">mapping and field admins</text>
+
+  <rect x="520" y="280" width="560" height="300" class="process"/>
+  <text x="720" y="350" class="box-title">AI-Driven RMIS Platform</text>
+  <text x="620" y="390" class="body">Ingestion, validation, tenant configuration, claims, incidents,</text>
+  <text x="620" y="414" class="body">reserves, risk scoring, dashboards, reports, OSHA and regulatory output</text>
+
+  <path d="M340 235 L520 340" class="line"/>
+  <text x="352" y="246" class="label">Claims, updates, searches, approvals</text>
+  <path d="M520 400 L340 262" class="line"/>
+  <text x="356" y="308" class="label">Views, statuses, dashboards, tasks</text>
+
+  <path d="M340 435 L520 420" class="line"/>
+  <text x="360" y="426" class="label">Structured source records and reference data</text>
+  <path d="M520 458 L340 458" class="line"/>
+  <text x="364" y="478" class="label">Processed statuses and reconciliation details</text>
+
+  <path d="M340 635 L520 500" class="line"/>
+  <text x="350" y="602" class="label">Input files, messages, attachments</text>
+  <path d="M520 540 L340 668" class="line"/>
+  <text x="354" y="704" class="label">Processed/error handling and acknowledgements</text>
+
+  <path d="M1080 360 L1260 235" class="line"/>
+  <text x="1088" y="282" class="label">OSHA and regulatory reports</text>
+  <path d="M1260 430 L1080 430" class="line"/>
+  <text x="1110" y="450" class="label">Dashboards, charts, tables, risk reports</text>
+  <path d="M1260 635 L1080 520" class="line"/>
+  <text x="1092" y="584" class="label">Tenant config changes, schema rules, label updates</text>
+  <path d="M1080 560 L1260 668" class="line"/>
+  <text x="1088" y="712" class="label">Validation results, config previews, publish status</text>
+</svg>

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RMIS Implementation Roadmap</title>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --surface: #ffffff;
+      --surface-2: #eef3ff;
+      --text: #1f2937;
+      --muted: #5b6473;
+      --line: #d8dfeb;
+      --accent: #1d4ed8;
+      --accent-soft: #dbeafe;
+      --phase: #2563eb;
+      --phase-soft: #bfdbfe;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+      background: linear-gradient(180deg, #eef4ff 0%, var(--bg) 100%);
+      color: var(--text);
+    }
+
+    .page {
+      max-width: 1500px;
+      margin: 0 auto;
+      padding: 32px 24px 48px;
+    }
+
+    h1, h2, h3 {
+      margin: 0;
+    }
+
+    h1 {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    h2 {
+      font-size: 22px;
+      margin-bottom: 16px;
+    }
+
+    h3 {
+      font-size: 18px;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .hero {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      padding: 28px;
+      box-shadow: 0 18px 50px rgba(15, 23, 42, 0.08);
+      margin-bottom: 24px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 18px;
+    }
+
+    .pill {
+      background: var(--surface-2);
+      color: var(--accent);
+      border: 1px solid #c7d8ff;
+      border-radius: 999px;
+      padding: 8px 12px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      padding: 24px;
+      box-shadow: 0 12px 36px rgba(15, 23, 42, 0.05);
+      margin-bottom: 20px;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin-top: 14px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 1100px;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 12px 10px;
+      vertical-align: top;
+      text-align: left;
+      font-size: 14px;
+    }
+
+    th {
+      background: #edf3ff;
+      color: #24406d;
+      font-weight: 700;
+      position: sticky;
+      top: 0;
+    }
+
+    .timeline th,
+    .timeline td {
+      text-align: center;
+      min-width: 58px;
+      padding: 10px 6px;
+    }
+
+    .timeline th:first-child,
+    .timeline td:first-child {
+      text-align: left;
+      min-width: 270px;
+      font-weight: 600;
+    }
+
+    .active {
+      background: linear-gradient(180deg, var(--phase-soft), #93c5fd);
+      color: #12325c;
+      font-weight: 700;
+    }
+
+    .phase-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .phase-card {
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+    }
+
+    .phase-label {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-radius: 999px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      margin-bottom: 10px;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 18px;
+    }
+
+    li {
+      margin-bottom: 6px;
+      line-height: 1.45;
+    }
+
+    .depends {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section class="hero">
+      <h1>RMIS Implementation Roadmap</h1>
+      <p>Phase-based delivery plan for the RMIS software system, organized to respect platform, tenant, ingestion, workflow, reporting, and analytics dependencies.</p>
+      <div class="hero-meta">
+        <span class="pill">12 phases</span>
+        <span class="pill">26 sprints</span>
+        <span class="pill">Feature backlog grouped by dependency</span>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Gantt-Style Phase Plan</h2>
+      <p>Each phase is a working increment and builds on the minimum set of earlier platform capabilities needed for the next layer.</p>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Phase</th>
+              <th>Name</th>
+              <th>Duration (Sprints)</th>
+              <th>Sprint Window</th>
+              <th>Depends On</th>
+              <th>Key Deliverables</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>P1</td><td>Platform Security and Tenant Isolation</td><td>2</td><td>S1-S2</td><td>-</td><td>Security Audit and Operational Controls: Adjuster persona access; Security Audit and Operational Controls: Admin persona access; Security Audit and Operational Controls: Custom roles and permissions; Security Audit and Operational Controls: Employee-supervisor persona access</td></tr>
+            <tr><td>P2</td><td>Tenant Metadata and User Administration</td><td>2</td><td>S3-S4</td><td>P1</td><td>Tenant Configuration and Metadata: Tenant-specific custom fields; Tenant Configuration and Metadata: Tenant-specific display names</td></tr>
+            <tr><td>P3</td><td>Test Tenant and Test Data Simulation</td><td>2</td><td>S5-S6</td><td>P1, P2</td><td>Data Ingestion and Source Integration: Programmatic test data ingestion screen; Data Ingestion and Source Integration: Sample data ingestion for test-client entities; Data Ingestion and Source Integration: Scheduled test data ingestion; Data Ingestion and Source Integration: Test data ingestion</td></tr>
+            <tr><td>P4</td><td>Ingestion Channel Foundation</td><td>2</td><td>S7-S8</td><td>P1, P2, P3</td><td>Data Ingestion and Source Integration: Client-specific ingestion setup; Data Ingestion and Source Integration: Error file routing; Data Ingestion and Source Integration: FTP incoming monitoring; Data Ingestion and Source Integration: Multi-source ingestion</td></tr>
+            <tr><td>P5</td><td>Template Mapping and Validation</td><td>2</td><td>S9-S10</td><td>P4</td><td>Template Mapping and Staging Validation: AI-assisted column mapping; Template Mapping and Staging Validation: Dry-run staging validation; Template Mapping and Staging Validation: Mapping approval flow; Template Mapping and Staging Validation: Reusable mapping rules</td></tr>
+            <tr><td>P6</td><td>Core Claims and Incident Operations</td><td>3</td><td>S11-S13</td><td>P5</td><td>Claims and Incident Management: Adjuster notes; Claims and Incident Management: Auto; Claims and Incident Management: Carrier outbound and inbound interface; Claims and Incident Management: Claim handling quality audit automation</td></tr>
+            <tr><td>P7</td><td>Policy Reserve and Financial Operations</td><td>2</td><td>S14-S15</td><td>P6</td><td>Policy and Coverage Management: Ability to attach mono-line and multi-line; Policy and Coverage Management: Ability to model various policy terms; Policy and Coverage Management: Certificate issuance; Policy and Coverage Management: Certificate tracking</td></tr>
+            <tr><td>P8</td><td>Workflow Task and Queue Operations</td><td>2</td><td>S16-S17</td><td>P6, P7</td><td>Workflow and Task Management: Add new records; Workflow and Task Management: Approval processes available; Workflow and Task Management: Email alerts; Workflow and Task Management: Escalation routing</td></tr>
+            <tr><td>P9</td><td>EHS and Compliance Operations</td><td>2</td><td>S18-S19</td><td>P6, P8</td><td>Environmental Health and Safety: Accident or Illness investigation; Environmental Health and Safety: Anonymous web-based reporting; Environmental Health and Safety: Behavioral based safety observation; Environmental Health and Safety: COPE tracking</td></tr>
+            <tr><td>P10</td><td>Dashboards Reports and Admin Analytics</td><td>3</td><td>S20-S22</td><td>P6, P7, P8, P9</td><td>Dashboards Analytics and Reporting: Ability to download to Excel and PDF; Dashboards Analytics and Reporting: Ability to schedule and burst report pages to recipients; Dashboards Analytics and Reporting: Admin dashboard for overall and tenant-wise reporting; Dashboards Analytics and Reporting: As of date reporting</td></tr>
+            <tr><td>P11</td><td>Risk Intelligence and Advanced Analytics</td><td>2</td><td>S23-S24</td><td>P6, P7, P8</td><td>Risk Intelligence and Scoring: Anomaly detection; Risk Intelligence and Scoring: Compliance score; Risk Intelligence and Scoring: Fraud score; Risk Intelligence and Scoring: Operational risk score</td></tr>
+            <tr><td>P12</td><td>Additional Risk Modules and Conversational Experience</td><td>2</td><td>S25-S26</td><td>P6, P7, P8, P10, P11</td><td>Additional Risk Modules: Asset management; Additional Risk Modules: Bonds; Additional Risk Modules: Contract management; Additional Risk Modules: Fleet or vehicle management</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Timeline View</h2>
+      <p>Active sprint cells highlight when each phase is expected to run.</p>
+      <div class="table-wrap">
+        <table class="timeline">
+          <thead>
+            <tr>
+              <th>Phase</th>
+              <th>S1</th><th>S2</th><th>S3</th><th>S4</th><th>S5</th><th>S6</th><th>S7</th><th>S8</th><th>S9</th><th>S10</th><th>S11</th><th>S12</th><th>S13</th><th>S14</th><th>S15</th><th>S16</th><th>S17</th><th>S18</th><th>S19</th><th>S20</th><th>S21</th><th>S22</th><th>S23</th><th>S24</th><th>S25</th><th>S26</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>P1 Platform Security and Tenant Isolation</td><td class="active">Run</td><td class="active">Run</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>P2 Tenant Metadata and User Administration</td><td></td><td></td><td class="active">Run</td><td class="active">Run</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>P3 Test Tenant and Test Data Simulation</td><td></td><td></td><td></td><td></td><td class="active">Run</td><td class="active">Run</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>P4 Ingestion Channel Foundation</td><td></td><td></td><td></td><td></td><td></td><td></td><td class="active">Run</td><td class="active">Run</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>P5 Template Mapping and Validation</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="active">Run</td><td class="active">Run</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>P6 Core Claims and Incident Operations</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="active">Run</td><td class="active">Run</td><td class="active">Run</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>P7 Policy Reserve and Financial Operations</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="active">Run</td><td class="active">Run</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>P8 Workflow Task and Queue Operations</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="active">Run</td><td class="active">Run</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>P9 EHS and Compliance Operations</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="active">Run</td><td class="active">Run</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>P10 Dashboards Reports and Admin Analytics</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="active">Run</td><td class="active">Run</td><td class="active">Run</td><td></td><td></td><td></td><td></td></tr>
+            <tr><td>P11 Risk Intelligence and Advanced Analytics</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="active">Run</td><td class="active">Run</td><td></td><td></td></tr>
+            <tr><td>P12 Additional Risk Modules and Conversational Experience</td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td></td><td class="active">Run</td><td class="active">Run</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>Phase Notes</h2>
+      <div class="phase-grid">
+        <article class="phase-card">
+          <div class="phase-label">P1</div>
+          <h3>Platform Security and Tenant Isolation</h3>
+          <div class="depends">Depends on: None</div>
+          <ul>
+            <li>Security Audit and Operational Controls: Adjuster persona access</li>
+            <li>Security Audit and Operational Controls: Admin persona access</li>
+            <li>Security Audit and Operational Controls: Custom roles and permissions</li>
+            <li>Security Audit and Operational Controls: Employee-supervisor persona access</li>
+            <li>Security Audit and Operational Controls: Operations-team persona access</li>
+            <li>Security Audit and Operational Controls: Persona-based data permissions</li>
+            <li>Security Audit and Operational Controls: Persona-based screen visibility</li>
+            <li>Security Audit and Operational Controls: Separate tenant data tables and schemas</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <div class="phase-label">P2</div>
+          <h3>Tenant Metadata and User Administration</h3>
+          <div class="depends">Depends on: P1</div>
+          <ul>
+            <li>Tenant Configuration and Metadata: Tenant-specific custom fields</li>
+            <li>Tenant Configuration and Metadata: Tenant-specific display names</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <div class="phase-label">P3</div>
+          <h3>Test Tenant and Test Data Simulation</h3>
+          <div class="depends">Depends on: P1, P2</div>
+          <ul>
+            <li>Data Ingestion and Source Integration: Programmatic test data ingestion screen</li>
+            <li>Data Ingestion and Source Integration: Sample data ingestion for test-client entities</li>
+            <li>Data Ingestion and Source Integration: Scheduled test data ingestion</li>
+            <li>Data Ingestion and Source Integration: Test data ingestion</li>
+            <li>Data Ingestion and Source Integration: Test data ingestion configuration screen and entities</li>
+            <li>Tenant Configuration and Metadata: Test data creation</li>
+            <li>Tenant Configuration and Metadata: Test-tenant simulation environment</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <div class="phase-label">P4</div>
+          <h3>Ingestion Channel Foundation</h3>
+          <div class="depends">Depends on: P1, P2, P3</div>
+          <ul>
+            <li>Data Ingestion and Source Integration: Client-specific ingestion setup</li>
+            <li>Data Ingestion and Source Integration: Error file routing</li>
+            <li>Data Ingestion and Source Integration: FTP incoming monitoring</li>
+            <li>Data Ingestion and Source Integration: Multi-source ingestion</li>
+            <li>Data Ingestion and Source Integration: Processed file movement</li>
+            <li>Security Audit and Operational Controls: Idempotent file processing</li>
+            <li>Security Audit and Operational Controls: Ingestion audit trail</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <div class="phase-label">P5</div>
+          <h3>Template Mapping and Validation</h3>
+          <div class="depends">Depends on: P4</div>
+          <ul>
+            <li>Template Mapping and Staging Validation: AI-assisted column mapping</li>
+            <li>Template Mapping and Staging Validation: Dry-run staging validation</li>
+            <li>Template Mapping and Staging Validation: Mapping approval flow</li>
+            <li>Template Mapping and Staging Validation: Reusable mapping rules</li>
+            <li>Template Mapping and Staging Validation: Schema match result</li>
+            <li>Template Mapping and Staging Validation: Template schema registry</li>
+            <li>Template Mapping and Staging Validation: Template schema validation</li>
+            <li>Template Mapping and Staging Validation: Tenant-specific staging schemas</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <div class="phase-label">P6</div>
+          <h3>Core Claims and Incident Operations</h3>
+          <div class="depends">Depends on: P5</div>
+          <ul>
+            <li>Claims and Incident Management: Adjuster notes</li>
+            <li>Claims and Incident Management: Auto</li>
+            <li>Claims and Incident Management: Carrier outbound and inbound interface</li>
+            <li>Claims and Incident Management: Claim handling quality audit automation</li>
+            <li>Claims and Incident Management: Claim record creation</li>
+            <li>Claims and Incident Management: EDI reporting</li>
+            <li>Claims and Incident Management: General Liability</li>
+            <li>Claims and Incident Management: ISO integration</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <div class="phase-label">P7</div>
+          <h3>Policy Reserve and Financial Operations</h3>
+          <div class="depends">Depends on: P6</div>
+          <ul>
+            <li>Policy and Coverage Management: Ability to attach mono-line and multi-line</li>
+            <li>Policy and Coverage Management: Ability to model various policy terms</li>
+            <li>Policy and Coverage Management: Certificate issuance</li>
+            <li>Policy and Coverage Management: Certificate tracking</li>
+            <li>Policy and Coverage Management: Coverage gaps and overlaps</li>
+            <li>Policy and Coverage Management: Deductible reimbursement tracking</li>
+            <li>Policy and Coverage Management: Policy details</li>
+            <li>Policy and Coverage Management: Policy erosion</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <div class="phase-label">P8</div>
+          <h3>Workflow Task and Queue Operations</h3>
+          <div class="depends">Depends on: P6, P7</div>
+          <ul>
+            <li>Workflow and Task Management: Add new records</li>
+            <li>Workflow and Task Management: Approval processes available</li>
+            <li>Workflow and Task Management: Email alerts</li>
+            <li>Workflow and Task Management: Escalation routing</li>
+            <li>Workflow and Task Management: Field updates</li>
+            <li>Workflow and Task Management: Graphical workflow designer</li>
+            <li>Workflow and Task Management: Inbound e-mail triggered workflow</li>
+            <li>Workflow and Task Management: Launch Web-services</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <div class="phase-label">P9</div>
+          <h3>EHS and Compliance Operations</h3>
+          <div class="depends">Depends on: P6, P8</div>
+          <ul>
+            <li>Environmental Health and Safety: Accident or Illness investigation</li>
+            <li>Environmental Health and Safety: Anonymous web-based reporting</li>
+            <li>Environmental Health and Safety: Behavioral based safety observation</li>
+            <li>Environmental Health and Safety: COPE tracking</li>
+            <li>Environmental Health and Safety: Corrective actions management</li>
+            <li>Environmental Health and Safety: DART rates and incident rates per exposure</li>
+            <li>Environmental Health and Safety: Incident reporting</li>
+            <li>Environmental Health and Safety: Root cause analysis</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <div class="phase-label">P10</div>
+          <h3>Dashboards Reports and Admin Analytics</h3>
+          <div class="depends">Depends on: P6, P7, P8, P9</div>
+          <ul>
+            <li>Dashboards Analytics and Reporting: Ability to download to Excel and PDF</li>
+            <li>Dashboards Analytics and Reporting: Ability to schedule and burst report pages to recipients</li>
+            <li>Dashboards Analytics and Reporting: Admin dashboard for overall and tenant-wise reporting</li>
+            <li>Dashboards Analytics and Reporting: As of date reporting</li>
+            <li>Dashboards Analytics and Reporting: Automatic scheduling of reports</li>
+            <li>Dashboards Analytics and Reporting: Custom data views</li>
+            <li>Dashboards Analytics and Reporting: Dashboard and report generation</li>
+            <li>Dashboards Analytics and Reporting: Dashboards available</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <div class="phase-label">P11</div>
+          <h3>Risk Intelligence and Advanced Analytics</h3>
+          <div class="depends">Depends on: P6, P7, P8</div>
+          <ul>
+            <li>Risk Intelligence and Scoring: Anomaly detection</li>
+            <li>Risk Intelligence and Scoring: Compliance score</li>
+            <li>Risk Intelligence and Scoring: Fraud score</li>
+            <li>Risk Intelligence and Scoring: Operational risk score</li>
+            <li>Risk Intelligence and Scoring: Overall risk score</li>
+            <li>Risk Intelligence and Scoring: Severity score</li>
+          </ul>
+        </article>
+        <article class="phase-card">
+          <div class="phase-label">P12</div>
+          <h3>Additional Risk Modules and Conversational Experience</h3>
+          <div class="depends">Depends on: P6, P7, P8, P10, P11</div>
+          <ul>
+            <li>Additional Risk Modules: Asset management</li>
+            <li>Additional Risk Modules: Bonds</li>
+            <li>Additional Risk Modules: Contract management</li>
+            <li>Additional Risk Modules: Fleet or vehicle management</li>
+            <li>Additional Risk Modules: Litigation management</li>
+            <li>Additional Risk Modules: MMSEA</li>
+            <li>Conversational AI and User Experience: Conversational claim search</li>
+            <li>Conversational AI and User Experience: Conversational reporting</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </div>
+</body>
+</html>

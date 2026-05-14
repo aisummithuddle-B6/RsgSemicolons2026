@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1080" viewBox="0 0 1700 1080" role="img" aria-labelledby="title desc">
+  <title id="title">RMIS Data Flow Diagram - Level 1 Core</title>
+  <desc id="desc">Level 1 data flow diagram showing major RMIS processes and data stores.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f2e8"/>
+      <stop offset="100%" stop-color="#e3edf1"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#355963"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #173139; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #516971; }
+      .entity { fill: #ffffff; stroke: #6f8f98; stroke-width: 2; rx: 18; }
+      .process { fill: #dbecef; stroke: #557983; stroke-width: 2.5; rx: 28; }
+      .store { fill: #efe7d7; stroke: #917753; stroke-width: 2; rx: 10; }
+      .line { stroke: #355963; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .label { font-size: 12px; fill: #3f5760; }
+      .box-title { font-size: 17px; font-weight: 700; }
+      .body { font-size: 13px; fill: #425a63; }
+    </style>
+  </defs>
+  <rect width="1700" height="1080" fill="url(#bg)"/>
+  <text x="60" y="58" class="title">RMIS Data Flow Diagram - Level 1 Core</text>
+  <text x="60" y="86" class="subtitle">Major internal processes and data stores in the RMIS platform</text>
+
+  <rect x="60" y="170" width="240" height="100" class="entity"/>
+  <text x="82" y="206" class="box-title">External Inputs</text>
+  <text x="82" y="232" class="body">Users, files, source systems, APIs</text>
+
+  <rect x="370" y="140" width="270" height="120" class="process"/>
+  <text x="400" y="182" class="box-title">P1. Ingestion and File Handling</text>
+  <text x="400" y="208" class="body">Capture inbound data and source metadata</text>
+
+  <rect x="730" y="140" width="300" height="120" class="process"/>
+  <text x="760" y="182" class="box-title">P2. Validation and Mapping</text>
+  <text x="760" y="208" class="body">Template matching, mapping, dry-run staging validation</text>
+
+  <rect x="1110" y="140" width="290" height="120" class="process"/>
+  <text x="1140" y="182" class="box-title">P3. RMIS Record Management</text>
+  <text x="1140" y="208" class="body">Claims, incidents, policies, reserves, tasks</text>
+
+  <rect x="1450" y="170" width="180" height="100" class="entity"/>
+  <text x="1472" y="206" class="box-title">Users and Consumers</text>
+  <text x="1472" y="232" class="body">UI, API, chat, analysts</text>
+
+  <rect x="370" y="390" width="270" height="120" class="process"/>
+  <text x="400" y="432" class="box-title">P4. AI Enrichment</text>
+  <text x="400" y="458" class="body">Extraction, summaries, scoring inputs, suggestions</text>
+
+  <rect x="730" y="390" width="300" height="120" class="process"/>
+  <text x="760" y="432" class="box-title">P5. Risk and Workflow Engine</text>
+  <text x="760" y="458" class="body">Scoring, assignment, escalation, alerts</text>
+
+  <rect x="1110" y="390" width="290" height="120" class="process"/>
+  <text x="1140" y="432" class="box-title">P6. Reporting and Compliance</text>
+  <text x="1140" y="458" class="body">Dashboards, charts, tables, OSHA, regulatory reports</text>
+
+  <rect x="220" y="700" width="250" height="90" class="store"/>
+  <text x="246" y="736" class="box-title">D1. File and Document Store</text>
+  <text x="246" y="760" class="body">Inbound, processed, error files</text>
+
+  <rect x="520" y="700" width="250" height="90" class="store"/>
+  <text x="546" y="736" class="box-title">D2. Tenant Metadata Store</text>
+  <text x="546" y="760" class="body">Templates, staging schemas, labels</text>
+
+  <rect x="820" y="700" width="250" height="90" class="store"/>
+  <text x="846" y="736" class="box-title">D3. Operational RMIS Store</text>
+  <text x="846" y="760" class="body">Claims, incidents, reserves, tasks</text>
+
+  <rect x="1120" y="700" width="250" height="90" class="store"/>
+  <text x="1146" y="736" class="box-title">D4. Audit and Analytics Store</text>
+  <text x="1146" y="760" class="body">Validation, movement, report data</text>
+
+  <path d="M300 220 L370 200" class="line"/>
+  <text x="306" y="190" class="label">Input files, messages, records</text>
+
+  <path d="M640 200 L730 200" class="line"/>
+  <text x="654" y="188" class="label">Parsed input and source metadata</text>
+
+  <path d="M1030 200 L1110 200" class="line"/>
+  <text x="1040" y="188" class="label">Approved mappings and validated data</text>
+
+  <path d="M1400 200 L1450 220" class="line"/>
+  <text x="1410" y="188" class="label">Records, statuses, reserve views</text>
+
+  <path d="M505 260 L505 390" class="line"/>
+  <text x="516" y="332" class="label">Unstructured content for AI extraction</text>
+
+  <path d="M880 260 L880 390" class="line"/>
+  <text x="892" y="332" class="label">Validated claim and incident data</text>
+
+  <path d="M1255 260 L1255 390" class="line"/>
+  <text x="1268" y="332" class="label">Operational records for reporting</text>
+
+  <path d="M505 510 L880 510" class="line"/>
+  <text x="612" y="500" class="label">AI outputs, anomalies, mapping help</text>
+
+  <path d="M1030 450 L1110 450" class="line"/>
+  <text x="1044" y="438" class="label">Workflow and risk outcomes</text>
+
+  <path d="M440 510 L350 700" class="line"/>
+  <text x="276" y="620" class="label">Files, documents, movement status</text>
+
+  <path d="M850 260 L650 700" class="line"/>
+  <text x="612" y="540" class="label">Schema usage and mapping rules</text>
+
+  <path d="M1255 260 L945 700" class="line"/>
+  <text x="1016" y="546" class="label">Claims, incidents, reserve transactions</text>
+
+  <path d="M1260 510 L1245 700" class="line"/>
+  <text x="1260" y="622" class="label">Dashboards, reports, audit logs</text>
+
+  <path d="M820 745 L770 745" class="line"/>
+  <text x="782" y="732" class="label">Config reads</text>
+  <path d="M1070 745 L1120 745" class="line"/>
+  <text x="1082" y="732" class="label">Analytics output</text>
+</svg>

@@ -1,0 +1,30 @@
+:root[data-theme="forest-ledger"] {
+  --font-family-base: "Tahoma", "Segoe UI", sans-serif;
+  --font-family-heading: "Tahoma", "Segoe UI", sans-serif;
+  --color-text: #19352f;
+  --color-text-muted: #5e7d75;
+  --color-text-subtle: #47645e;
+  --color-accent: #2f855a;
+  --color-accent-strong: #236844;
+  --color-on-accent: #ffffff;
+  --color-danger: #9b2c2c;
+  --color-surface: #fbfffd;
+  --color-surface-alt: #eff8f3;
+  --color-surface-overlay: rgba(251, 255, 253, 0.94);
+  --color-surface-overlay-strong: rgba(241, 251, 245, 0.92);
+  --color-page: #eaf5ef;
+  --color-border: #c9dfd3;
+  --color-border-strong: #b0d0c0;
+  --color-divider: #dcebe3;
+  --color-chip-bg: #ddf1e6;
+  --color-chip-text: #1f5f40;
+  --color-selected: #edf9f2;
+  --color-nav-hover: #dff2e7;
+  --gradient-app:
+    radial-gradient(circle at top left, rgba(47, 133, 90, 0.18), transparent 28%),
+    linear-gradient(180deg, #f9fefb 0%, #eaf5ef 100%);
+  --gradient-login:
+    radial-gradient(circle at top left, rgba(47, 133, 90, 0.22), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(120, 194, 148, 0.22), transparent 24%),
+    linear-gradient(180deg, #fbfffd 0%, #e7f5eb 100%);
+}

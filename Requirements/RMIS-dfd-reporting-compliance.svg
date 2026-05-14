@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1040" viewBox="0 0 1680 1040" role="img" aria-labelledby="title desc">
+  <title id="title">RMIS Data Flow Diagram - Reporting and Compliance</title>
+  <desc id="desc">Data flow diagram for dashboards, risk reporting, OSHA reporting, and regulatory report generation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f2e8"/>
+      <stop offset="100%" stop-color="#e3edf1"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#355963"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #173139; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #516971; }
+      .entity { fill: #ffffff; stroke: #6f8f98; stroke-width: 2; rx: 18; }
+      .process { fill: #dbecef; stroke: #557983; stroke-width: 2.5; rx: 28; }
+      .store { fill: #efe7d7; stroke: #917753; stroke-width: 2; rx: 10; }
+      .line { stroke: #355963; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .label { font-size: 12px; fill: #3f5760; }
+      .box-title { font-size: 17px; font-weight: 700; }
+      .body { font-size: 13px; fill: #425a63; }
+    </style>
+  </defs>
+  <rect width="1680" height="1040" fill="url(#bg)"/>
+  <text x="60" y="58" class="title">RMIS Data Flow Diagram - Reporting and Compliance</text>
+  <text x="60" y="86" class="subtitle">Data movement for dashboards, charts, tables, risk reports, OSHA, and regulatory reporting</text>
+
+  <rect x="60" y="170" width="230" height="100" class="entity"/>
+  <text x="82" y="206" class="box-title">Requestors</text>
+  <text x="82" y="232" class="body">Users, schedules, API, chat</text>
+
+  <rect x="360" y="140" width="280" height="120" class="process"/>
+  <text x="390" y="182" class="box-title">P1. Report Request Handler</text>
+  <text x="390" y="208" class="body">Resolve tenant, filters, output mode</text>
+
+  <rect x="730" y="140" width="290" height="120" class="process"/>
+  <text x="760" y="182" class="box-title">P2. Dataset Assembly</text>
+  <text x="760" y="208" class="body">Pull claims, incidents, reserves, safety, compliance data</text>
+
+  <rect x="1110" y="140" width="280" height="120" class="process"/>
+  <text x="1140" y="182" class="box-title">P3. Output Generation</text>
+  <text x="1140" y="208" class="body">Dashboards, charts, tables, report bodies</text>
+
+  <rect x="1460" y="170" width="170" height="100" class="entity"/>
+  <text x="1482" y="206" class="box-title">Consumers</text>
+  <text x="1482" y="232" class="body">UI, exports, endpoints</text>
+
+  <rect x="360" y="390" width="280" height="120" class="process"/>
+  <text x="390" y="432" class="box-title">P4. Compliance Formatting</text>
+  <text x="390" y="458" class="body">OSHA and regulatory reporting rules</text>
+
+  <rect x="730" y="390" width="290" height="120" class="process"/>
+  <text x="760" y="432" class="box-title">P5. Narrative and Summary</text>
+  <text x="760" y="458" class="body">Optional AI summaries and explanations</text>
+
+  <rect x="1110" y="390" width="280" height="120" class="process"/>
+  <text x="1140" y="432" class="box-title">P6. Delivery and Distribution</text>
+  <text x="1140" y="458" class="body">Export, schedule, send, publish, submit</text>
+
+  <rect x="180" y="740" width="250" height="90" class="store"/>
+  <text x="206" y="776" class="box-title">D1. Operational RMIS Store</text>
+  <text x="206" y="800" class="body">Claims, reserves, incidents, tasks</text>
+
+  <rect x="500" y="740" width="250" height="90" class="store"/>
+  <text x="526" y="776" class="box-title">D2. Tenant Metadata Store</text>
+  <text x="526" y="800" class="body">Labels, custom fields, report config</text>
+
+  <rect x="820" y="740" width="250" height="90" class="store"/>
+  <text x="846" y="776" class="box-title">D3. Analytics Store</text>
+  <text x="846" y="800" class="body">KPIs, aggregates, cached visuals</text>
+
+  <rect x="1140" y="740" width="250" height="90" class="store"/>
+  <text x="1166" y="776" class="box-title">D4. Compliance Rules Store</text>
+  <text x="1166" y="800" class="body">OSHA and regulatory rule sets</text>
+
+  <rect x="1460" y="740" width="170" height="90" class="store"/>
+  <text x="1482" y="776" class="box-title">D5. Report Archive</text>
+  <text x="1482" y="800" class="body">Generated outputs</text>
+
+  <path d="M290 220 L360 200" class="line"/>
+  <text x="298" y="190" class="label">Requested filters, output type, schedule</text>
+
+  <path d="M640 200 L730 200" class="line"/>
+  <text x="650" y="188" class="label">Tenant-aware dataset request</text>
+
+  <path d="M1020 200 L1110 200" class="line"/>
+  <text x="1032" y="188" class="label">Prepared data for visuals and reports</text>
+
+  <path d="M1390 200 L1460 220" class="line"/>
+  <text x="1400" y="188" class="label">Dashboards, tables, exported reports</text>
+
+  <path d="M500 260 L500 390" class="line"/>
+  <text x="512" y="332" class="label">Compliance-driven output requests</text>
+
+  <path d="M1020 450 L1110 450" class="line"/>
+  <text x="1030" y="438" class="label">Narratives and formatted report sections</text>
+
+  <path d="M885 260 L885 390" class="line"/>
+  <text x="898" y="332" class="label">Assembled data for summary generation</text>
+
+  <path d="M500 510 L885 510" class="line"/>
+  <text x="626" y="500" class="label">Formatted compliance datasets</text>
+
+  <path d="M870 510 L305 740" class="line"/>
+  <text x="454" y="658" class="label">Reads claim, incident, reserve, payment data</text>
+
+  <path d="M790 200 L625 740" class="line"/>
+  <text x="598" y="474" class="label">Reads labels, custom fields, report config</text>
+
+  <path d="M1020 200 L945 740" class="line"/>
+  <text x="960" y="470" class="label">Reads aggregates and visualization data</text>
+
+  <path d="M500 510 L1265 740" class="line"/>
+  <text x="930" y="650" class="label">Reads OSHA and regulatory rule sets</text>
+
+  <path d="M1250 510 L1545 740" class="line"/>
+  <text x="1440" y="650" class="label">Stores generated outputs and history</text>
+</svg>

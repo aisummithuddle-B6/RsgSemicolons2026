@@ -1,0 +1,143 @@
+section,area,item,details,priority,source_artifact
+Document Purpose,Purpose,Test plan objective,"Define the overall validation approach for the AI-driven multi-tenant RMIS software system covering functional integration validation security workflow reporting and tenant-specific testing.",High,RMIS-software-test-plan.md
+Test Objectives,Objective,Requirements validation,"Confirm the RMIS platform satisfies module and feature requirements.",High,RMIS-software-test-plan.md
+Test Objectives,Objective,Tenant configuration validation,"Confirm tenant-specific configuration including labels custom fields schemas and mappings behaves correctly.",High,RMIS-software-test-plan.md
+Test Objectives,Objective,Ingestion validation,"Confirm ingestion template validation mapping and dry-run staging validation operate reliably.",High,RMIS-software-test-plan.md
+Test Objectives,Objective,Claims and reserve validation,"Confirm claims incidents reserves and workflows operate correctly.",High,RMIS-software-test-plan.md
+Test Objectives,Objective,Reporting validation,"Confirm dashboards risk reports OSHA outputs and regulatory reports are generated accurately.",High,RMIS-software-test-plan.md
+Test Objectives,Objective,Security and audit validation,"Confirm permissions auditability and tenant isolation are enforced.",High,RMIS-software-test-plan.md
+Test Objectives,Objective,AI behavior validation,"Confirm AI-assisted behaviors are useful explainable and safe with human review.",Medium,RMIS-software-test-plan.md
+System Under Test,Module,Tenant Configuration and Metadata,"Field labels custom fields tenant metadata schemas and mapping administration.",High,RMIS-module-requirements.md
+System Under Test,Module,Data Ingestion and Source Integration,"Email API portal FTP/SFTP and shared file ingestion with source-specific behavior.",High,RMIS-module-requirements.md
+System Under Test,Module,Template Mapping and Staging Validation,"Template schema registry schema validation AI mapping and dry-run staging validation.",High,RMIS-module-requirements.md
+System Under Test,Module,Claims and Incident Management,"Claim incident document and operational handling lifecycle.",High,RMIS-module-requirements.md
+System Under Test,Module,Policy and Coverage Management,"Policy listings details certificates coverage terms and erosion.",Medium,RMIS-module-requirements.md
+System Under Test,Module,Reserve and Financial Management,"Reserve display history movement and payment-related functions.",High,RMIS-module-requirements.md
+System Under Test,Module,Risk Intelligence and Scoring,"Severity fraud compliance and operational scoring plus anomaly detection.",High,RMIS-module-requirements.md
+System Under Test,Module,Workflow and Task Management,"Task routing approvals escalations and notifications.",High,RMIS-module-requirements.md
+System Under Test,Module,Dashboards Analytics and Reporting,"Dashboards charts tables risk reports OSHA and regulatory reports.",High,RMIS-module-requirements.md
+System Under Test,Module,Environmental Health and Safety,"Incident safety corrective action and OSHA-related functions.",Medium,RMIS-module-requirements.md
+System Under Test,Module,Additional Risk Modules,"Fleet asset contract litigation bonds MMSEA and similar optional modules.",Low,RMIS-module-requirements.md
+System Under Test,Module,Conversational AI and User Experience,"Natural-language interactions reporting and search experiences.",Medium,RMIS-module-requirements.md
+System Under Test,Module,Security Audit and Operational Controls,"Audit trails access controls and duplicate-processing prevention.",High,RMIS-module-requirements.md
+Scope,In Scope,Functional modules,"All prioritized modules and feature behaviors are in scope for testing.",High,RMIS-software-test-plan.md
+Scope,In Scope,Test-tenant simulation,"Test-tenant simulation capability using sample data is in scope.",High,RMIS-software-test-plan.md
+Scope,In Scope,Tenant metadata,"Tenant-specific label overrides and custom fields are in scope.",High,RMIS-software-test-plan.md
+Scope,In Scope,Ingestion flows,"Tenant-specific ingestion sources file routing and validation are in scope.",High,RMIS-software-test-plan.md
+Scope,In Scope,Tenant schema and table isolation,"Tenant data isolation using separate tables and separate schemas is in scope.",High,RMIS-software-test-plan.md
+Scope,In Scope,Validation and mapping,"Template schema validation AI mapping and dry-run staging validation are in scope.",High,RMIS-software-test-plan.md
+Scope,In Scope,Operational processing,"Claim creation reserve display workflow routing and risk scoring are in scope.",High,RMIS-software-test-plan.md
+Scope,In Scope,Reporting and compliance,"Dashboards risk reports OSHA outputs and regulatory reports are in scope.",High,RMIS-software-test-plan.md
+Scope,In Scope,Security,"Role-based access audit trails and tenant isolation are in scope.",High,RMIS-software-test-plan.md
+Scope,Out of Scope,External system internals,"Carrier TPA and regulator internals are out of scope except for interface validation and stubbing.",Medium,RMIS-software-test-plan.md
+Scope,Out of Scope,Production benchmarking,"Production-scale performance benchmarking is out of scope unless scheduled separately.",Low,RMIS-software-test-plan.md
+Scope,Out of Scope,Long-term retraining,"Long-term model retraining effectiveness is out of scope beyond current acceptance checks.",Low,RMIS-software-test-plan.md
+Test Strategy,Layer,Unit Testing,"Validate backend services rules scoring logic report helpers and tenant metadata resolution.",High,RMIS-software-test-plan.md
+Test Strategy,Layer,Integration Testing,"Validate ingestion template validation mapping staging validation workflow triggers and report assembly.",High,RMIS-software-test-plan.md
+Test Strategy,Layer,Test-tenant simulation testing,"Validate end-to-end simulation using a dedicated test-tenant and sample data across supported entities.",High,RMIS-software-test-plan.md
+Test Strategy,Layer,System Testing,"Validate end-to-end scenarios and module interactions under realistic tenant configurations.",High,RMIS-software-test-plan.md
+Test Strategy,Layer,User Acceptance Testing,"Validate business scenarios operational workflows reserves and compliance outputs with stakeholders.",High,RMIS-software-test-plan.md
+Test Strategy,Layer,Regression Testing,"Validate changed modules and core business flows before release.",High,RMIS-software-test-plan.md
+Test Types,Type,Functional Testing,"Verify feature behavior across claims policies reserves workflows dashboards and reports.",High,RMIS-software-test-plan.md
+Test Types,Type,Validation Testing,"Verify schema mismatches staging validation failures invalid values and incomplete inputs.",High,RMIS-software-test-plan.md
+Test Types,Type,Integration Testing,"Verify source integrations file routing mapping reuse and export pipelines.",High,RMIS-software-test-plan.md
+Test Types,Type,Security Testing,"Verify tenant isolation role-based access and restricted configuration behavior.",High,RMIS-software-test-plan.md
+Test Types,Type,Tenant Storage Isolation Testing,"Verify different tenants use separate tables and separate schemas and that reporting or APIs do not cross those storage boundaries.",High,RMIS-software-test-plan.md
+Test Types,Type,Audit and Compliance Testing,"Verify file movement history validation logs reserve history and report traceability.",High,RMIS-software-test-plan.md
+Test Types,Type,Usability Testing,"Verify tenant-admin workflows mapping review dashboard readability and report usability.",Medium,RMIS-software-test-plan.md
+Test Types,Type,Performance and Reliability Testing,"Verify large file ingestion repeated polling report generation timing and retry behavior.",Medium,RMIS-software-test-plan.md
+Test Types,Type,AI-Assisted Workflow Testing,"Verify extraction confidence mapping confidence anomaly outputs and conversational quality.",High,RMIS-software-test-plan.md
+Test Environments,Environment,Development,"Used for local development checks and early integration testing.",Medium,RMIS-software-test-plan.md
+Test Environments,Environment,QA or Test,"Primary environment for system testing regression testing and integration validation.",High,RMIS-software-test-plan.md
+Test Environments,Environment,UAT,"Business validation environment with realistic tenant configurations and sample files.",High,RMIS-software-test-plan.md
+Test Data,Requirement,Multi-tenant data,"Provide multiple tenants with different labels custom fields sources and schemas.",High,RMIS-software-test-plan.md
+Test Data,Requirement,Test-tenant simulation data,"Provide a dedicated test-tenant with sample data sets across supported entities for safe simulation.",High,RMIS-software-test-plan.md
+Test Data,Requirement,Source variation,"Provide email FTP/SFTP API and portal source examples.",High,RMIS-software-test-plan.md
+Test Data,Requirement,Schema variation,"Provide valid invalid and warning template and staging schema examples.",High,RMIS-software-test-plan.md
+Test Data,Requirement,Claims variation,"Provide workers compensation auto property and general liability scenarios.",High,RMIS-software-test-plan.md
+Test Data,Requirement,Reserve and payment data,"Provide reserve movement reserve type payment and financial examples.",High,RMIS-software-test-plan.md
+Test Data,Requirement,Compliance data,"Provide OSHA and regulatory reporting data sets.",High,RMIS-software-test-plan.md
+Test Data,Required Set,Valid structured input,"A valid structured import file matching a tenant template.",High,RMIS-software-test-plan.md
+Test Data,Required Set,Warning structured input,"A structured file that yields a compatible match with warnings.",High,RMIS-software-test-plan.md
+Test Data,Required Set,Failed template input,"A structured input that fails template-schema validation.",High,RMIS-software-test-plan.md
+Test Data,Required Set,Failed staging input,"An input that fails dry-run staging validation.",High,RMIS-software-test-plan.md
+Test Data,Required Set,Unstructured claim email,"An unstructured claim email with attachment for extraction testing.",Medium,RMIS-software-test-plan.md
+Test Data,Required Set,High-risk claim,"A high-risk claim containing fraud or escalation indicators.",High,RMIS-software-test-plan.md
+Test Data,Required Set,Reserve history case,"A claim with multiple reserve updates and reserve history.",High,RMIS-software-test-plan.md
+Test Data,Required Set,OSHA data set,"An OSHA-reportable incident set for compliance output validation.",High,RMIS-software-test-plan.md
+Test Data,Required Set,Cross-tenant denial set,"Data and users required to test tenant isolation and permission denials.",High,RMIS-software-test-plan.md
+Test Data,Required Set,Multi-tenant storage isolation set,"Tenant-specific schema or table records required to validate separate storage boundaries and tenant-scoped reporting.",High,RMIS-software-test-plan.md
+Test Data,Required Set,End-to-end simulation set,"A sample data set for all supported test-client entities in the test-tenant.",High,RMIS-software-test-plan.md
+Entry Criteria,Criterion,Requirements approved,"Approved requirements and baseline feature definitions are available.",High,RMIS-software-test-plan.md
+Entry Criteria,Criterion,Build deployed,"Target build is deployed to the intended test environment.",High,RMIS-software-test-plan.md
+Entry Criteria,Criterion,Test data loaded,"Tenant configurations and test data are loaded and accessible.",High,RMIS-software-test-plan.md
+Entry Criteria,Criterion,Environment blockers resolved,"Major environment blockers are resolved or accepted.",High,RMIS-software-test-plan.md
+Entry Criteria,Criterion,Integrations available,"Critical integrations are mocked or available for testing.",High,RMIS-software-test-plan.md
+Exit Criteria,Criterion,Critical and high cases executed,"All critical and high-priority test cases are executed.",High,RMIS-feature-test-cases.csv
+Exit Criteria,Criterion,Critical defects resolved,"All critical defects are resolved or formally accepted.",High,RMIS-software-test-plan.md
+Exit Criteria,Criterion,Regression pass,"High-priority regression coverage passes.",High,RMIS-software-test-plan.md
+Exit Criteria,Criterion,Core flow pass,"Core ingestion claim reserve workflow dashboard and reporting flows pass.",High,RMIS-software-test-plan.md
+Exit Criteria,Criterion,Security validated,"Tenant isolation audit logging and role enforcement are validated.",High,RMIS-software-test-plan.md
+Deliverables,Deliverable,Test plan,"Approved software test plan document.",High,RMIS-software-test-plan.md
+Deliverables,Deliverable,Feature test case inventory,"Detailed feature-level test cases in CSV format.",High,RMIS-feature-test-cases.csv
+Deliverables,Deliverable,Execution results,"Recorded pass fail blocked and not-run outcomes.",High,RMIS-software-test-plan.md
+Deliverables,Deliverable,Defect log,"Defect register for failures found during testing.",High,RMIS-software-test-plan.md
+Deliverables,Deliverable,Regression summary,"Summary of regression execution and results.",Medium,RMIS-software-test-plan.md
+Deliverables,Deliverable,UAT sign-off summary,"Business approval summary for acceptance testing.",Medium,RMIS-software-test-plan.md
+Deliverables,Deliverable,Test closure report,"End-of-cycle testing summary and closure recommendation.",Medium,RMIS-software-test-plan.md
+Roles and Responsibilities,Role,QA Team,"Create maintain test cases execute tests and retest defects.",High,RMIS-software-test-plan.md
+Roles and Responsibilities,Role,Developers,"Fix defects support unit and integration testing and provide technical clarification.",High,RMIS-software-test-plan.md
+Roles and Responsibilities,Role,Product or Business Stakeholders,"Validate requirements participate in UAT and approve acceptance.",High,RMIS-software-test-plan.md
+Roles and Responsibilities,Role,Tenant or Client Representatives,"Validate tenant-specific metadata source files and operational workflows.",Medium,RMIS-software-test-plan.md
+Module Coverage,Coverage,Tenant Configuration and Metadata,"Cover field display overrides custom fields UI rendering and cross-tenant restrictions.",High,RMIS-software-test-plan.md
+Module Coverage,Coverage,Data Ingestion and Source Integration,"Cover email and FTP/SFTP ingestion processed movement error routing and source metadata.",High,RMIS-software-test-plan.md
+Module Coverage,Coverage,Test-tenant simulation,"Cover use of a dedicated test-tenant and sample data ingestion across supported entities.",High,RMIS-software-test-plan.md
+Module Coverage,Coverage,Template Mapping and Staging Validation,"Cover template match detection AI mapping approval dry-run validation and no-import error results.",High,RMIS-software-test-plan.md
+Module Coverage,Coverage,Claims and Incident Management,"Cover claim and incident creation document linking notes and intake flows.",High,RMIS-software-test-plan.md
+Module Coverage,Coverage,Policy and Coverage Management,"Cover policy details certificates erosion deductible tracking and gap analysis.",Medium,RMIS-software-test-plan.md
+Module Coverage,Coverage,Reserve and Financial Management,"Cover reserve creation reserve display reserve history and payment functions.",High,RMIS-software-test-plan.md
+Module Coverage,Coverage,Risk Intelligence and Scoring,"Cover severity fraud compliance and operational scoring plus anomaly outputs.",High,RMIS-software-test-plan.md
+Module Coverage,Coverage,Workflow and Task Management,"Cover task creation triggered workflow approvals escalations and notifications.",High,RMIS-software-test-plan.md
+Module Coverage,Coverage,Dashboards Analytics and Reporting,"Cover dashboards charts tables exports drill-down and scheduled reports.",High,RMIS-software-test-plan.md
+Module Coverage,Coverage,Environmental Health and Safety,"Cover incident reporting corrective actions training tracking and OSHA readiness.",Medium,RMIS-software-test-plan.md
+Module Coverage,Coverage,Additional Risk Modules,"Cover fleet assets litigation contracts MMSEA and enabled optional modules.",Low,RMIS-software-test-plan.md
+Module Coverage,Coverage,Conversational AI and User Experience,"Cover natural-language claim reserve and reporting interactions.",Medium,RMIS-software-test-plan.md
+Module Coverage,Coverage,Security Audit and Operational Controls,"Cover access control audit completeness and duplicate-processing prevention.",High,RMIS-software-test-plan.md
+Module Coverage,Coverage,Tenant storage isolation,"Cover separate schema and separate table isolation plus cross-tenant denial and tenant-scoped reporting validation.",High,RMIS-software-test-plan.md
+Defect Management,Severity,Critical,"Prevents core business flow or causes data integrity or compliance failure.",High,RMIS-software-test-plan.md
+Defect Management,Severity,High,"Major feature failure with no acceptable workaround.",High,RMIS-software-test-plan.md
+Defect Management,Severity,Medium,"Important issue with workaround available.",Medium,RMIS-software-test-plan.md
+Defect Management,Severity,Low,"Cosmetic minor usability or low-impact issue.",Low,RMIS-software-test-plan.md
+Risks and Mitigations,Risk,Tenant variability,"Tenant-specific configurations increase complexity and regression exposure.",High,RMIS-software-test-plan.md
+Risks and Mitigations,Mitigation,Multi-tenant regression,"Use multi-tenant data sets and regression suites per configuration type.",High,RMIS-software-test-plan.md
+Risks and Mitigations,Risk,AI mapping inconsistency,"AI mapping suggestions may vary for changed layouts.",High,RMIS-software-test-plan.md
+Risks and Mitigations,Mitigation,Human approval and thresholds,"Use confidence thresholds human approval and mapping history.",High,RMIS-software-test-plan.md
+Risks and Mitigations,Risk,Tenant storage boundary failure,"Tenant data separation may be implemented incorrectly or bypassed by reporting or integration logic.",High,RMIS-software-test-plan.md
+Risks and Mitigations,Mitigation,Tenant isolation release checks,"Validate separate tenant schemas separate tables cross-tenant denial scenarios and tenant-scoped reporting in every release cycle.",High,RMIS-software-test-plan.md
+Risks and Mitigations,Risk,Simulation data leakage,"Simulation data in a test-tenant may be confused with or leak into production-like tenant data.",High,RMIS-software-test-plan.md
+Risks and Mitigations,Mitigation,Simulation isolation checks,"Use a dedicated test-tenant explicit simulation labeling and tenant-scoped validation of reports and searches.",High,RMIS-software-test-plan.md
+Risks and Mitigations,Risk,Dry-run divergence,"Dry-run staging validation may diverge from actual import behavior.",Medium,RMIS-software-test-plan.md
+Risks and Mitigations,Mitigation,Controlled comparison,"Compare dry-run results with controlled import outcomes in lower environments.",Medium,RMIS-software-test-plan.md
+Risks and Mitigations,Risk,Compliance output variability,"OSHA and regulatory outputs may vary by jurisdiction or rule interpretation.",High,RMIS-software-test-plan.md
+Risks and Mitigations,Mitigation,Stakeholder validation,"Validate outputs with business and compliance stakeholders using known scenarios.",High,RMIS-software-test-plan.md
+Automation Recommendations,Priority,Template schema validation,"Automate template schema validation first.",High,RMIS-software-test-plan.md
+Automation Recommendations,Priority,Dry-run staging validation,"Automate dry-run staging validation checks.",High,RMIS-software-test-plan.md
+Automation Recommendations,Priority,Mapping-rule reuse,"Automate mapping rule reuse and expected mapping behavior.",High,RMIS-software-test-plan.md
+Automation Recommendations,Priority,Reserve display checks,"Automate reserve display and reserve-history validation.",High,RMIS-software-test-plan.md
+Automation Recommendations,Priority,Workflow triggers,"Automate workflow trigger and escalation tests.",High,RMIS-software-test-plan.md
+Automation Recommendations,Priority,Report generation smoke tests,"Automate smoke tests for report and dashboard generation.",High,RMIS-software-test-plan.md
+Automation Recommendations,Priority,Tenant-isolation checks,"Automate tenant-isolation and access control checks.",High,RMIS-software-test-plan.md
+Automation Recommendations,Priority,Tenant schema and table isolation checks,"Automate checks that verify separate tenant tables schemas and tenant-scoped reporting boundaries.",High,RMIS-software-test-plan.md
+Automation Recommendations,Priority,Test-tenant simulation smoke flow,"Automate an end-to-end smoke flow for sample data ingestion and simulation within the test-tenant.",High,RMIS-software-test-plan.md
+Traceability,Mapping,Requirement to feature,"Each requirement should trace to one or more features.",High,RMIS-feature-requirements.csv
+Traceability,Mapping,Feature to test case,"Each feature should trace to one or more test cases.",High,RMIS-feature-test-cases.csv
+Traceability,Mapping,Test case to result,"Each executed test case should trace to an execution result.",High,RMIS-software-test-plan.md
+Traceability,Mapping,Result to defect,"Each failed result should trace to a defect if applicable.",High,RMIS-software-test-plan.md
+Execution Targets,Target,Critical and high test execution,"Execute 100 percent of critical and high-priority test cases.",High,RMIS-software-test-plan.md
+Execution Targets,Target,Security execution,"Execute 100 percent of cross-tenant security tests.",High,RMIS-software-test-plan.md
+Execution Targets,Target,Tenant storage isolation execution,"Execute 100 percent of tenant schema and separate-table isolation tests.",High,RMIS-software-test-plan.md
+Execution Targets,Target,Test-tenant simulation execution,"Execute 100 percent of test-tenant simulation tests.",High,RMIS-software-test-plan.md
+Execution Targets,Target,Ingestion execution,"Execute 100 percent of ingestion validation tests.",High,RMIS-software-test-plan.md
+Execution Targets,Target,Reserve execution,"Execute 100 percent of reserve display tests.",High,RMIS-software-test-plan.md
+Execution Targets,Target,Compliance reporting execution,"Execute 100 percent of OSHA and regulatory reporting tests.",High,RMIS-software-test-plan.md
+Execution Targets,Target,Regression before release,"Run regression for all changed modules before release.",High,RMIS-software-test-plan.md

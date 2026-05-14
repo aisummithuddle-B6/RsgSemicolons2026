@@ -1,0 +1,246 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1700" height="1080" viewBox="0 0 1700 1080" role="img" aria-labelledby="title desc">
+  <title id="title">RMIS System Components Diagram</title>
+  <desc id="desc">Component diagram for a multi-tenant AI-driven RMIS showing channels, applications, services, data stores, and external systems.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f2e8"/>
+      <stop offset="100%" stop-color="#e3edf2"/>
+    </linearGradient>
+    <linearGradient id="zonefill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f8fbfc"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#355963"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #163038; }
+      .title { font-size: 32px; font-weight: 700; }
+      .subtitle { font-size: 16px; fill: #4e686f; }
+      .zone { fill: url(#zonefill); stroke: #b4c3c9; stroke-width: 1.5; rx: 24; }
+      .zone-title { font-size: 20px; font-weight: 700; fill: #22454f; }
+      .component { fill: #ffffff; stroke: #6f8f98; stroke-width: 2; rx: 18; }
+      .platform { fill: #dcecf0; stroke: #557983; stroke-width: 2.2; rx: 18; }
+      .data { fill: #efe7d7; stroke: #917753; stroke-width: 2; rx: 18; }
+      .secure { fill: #deeddc; stroke: #688867; stroke-width: 2; rx: 18; }
+      .warn { fill: #f6dfdb; stroke: #b16f65; stroke-width: 2; rx: 18; }
+      .line { stroke: #355963; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .dash { stroke-dasharray: 8 8; }
+      .box-title { font-size: 17px; font-weight: 700; }
+      .body { font-size: 13px; fill: #415a62; }
+      .small { font-size: 12px; fill: #5a7178; }
+    </style>
+  </defs>
+
+  <rect width="1700" height="1080" fill="url(#bg)"/>
+
+  <text x="58" y="58" class="title">RMIS System Components Diagram</text>
+  <text x="58" y="88" class="subtitle">Multi-tenant AI-driven RMIS platform with configurable ingestion, claims operations, tenant isolation, analytics, and compliance reporting</text>
+
+  <rect x="40" y="126" width="240" height="900" class="zone"/>
+  <rect x="305" y="126" width="260" height="900" class="zone"/>
+  <rect x="590" y="126" width="470" height="900" class="zone"/>
+  <rect x="1085" y="126" width="290" height="900" class="zone"/>
+  <rect x="1400" y="126" width="260" height="900" class="zone"/>
+
+  <text x="66" y="164" class="zone-title">Client Channels</text>
+  <text x="332" y="164" class="zone-title">Experience Layer</text>
+  <text x="616" y="164" class="zone-title">Application Services</text>
+  <text x="1112" y="164" class="zone-title">Data and AI</text>
+  <text x="1426" y="164" class="zone-title">External Systems</text>
+
+  <rect x="64" y="194" width="192" height="94" class="component"/>
+  <text x="84" y="228" class="box-title">Web Users</text>
+  <text x="84" y="252" class="body">Admin, operations, support,</text>
+  <text x="84" y="272" class="body">adjuster, supervisor</text>
+
+  <rect x="64" y="316" width="192" height="94" class="component"/>
+  <text x="84" y="350" class="box-title">Conversational Users</text>
+  <text x="84" y="374" class="body">Natural-language search,</text>
+  <text x="84" y="394" class="body">reports, summaries</text>
+
+  <rect x="64" y="438" width="192" height="94" class="component"/>
+  <text x="84" y="472" class="box-title">File Inputs</text>
+  <text x="84" y="496" class="body">Email, PDF, scans,</text>
+  <text x="84" y="516" class="body">portal uploads</text>
+
+  <rect x="64" y="560" width="192" height="94" class="component"/>
+  <text x="84" y="594" class="box-title">Structured Inputs</text>
+  <text x="84" y="618" class="body">API feeds, FTP/SFTP,</text>
+  <text x="84" y="638" class="body">shared drops</text>
+
+  <rect x="64" y="682" width="192" height="126" class="warn"/>
+  <text x="84" y="716" class="box-title">Tenant Variants</text>
+  <text x="84" y="740" class="body">Different templates, labels,</text>
+  <text x="84" y="760" class="body">staging schemas, custom</text>
+  <text x="84" y="780" class="body">fields, and sources</text>
+
+  <rect x="329" y="194" width="212" height="94" class="platform"/>
+  <text x="350" y="228" class="box-title">Angular Web App</text>
+  <text x="350" y="252" class="body">Forms, workspaces,</text>
+  <text x="350" y="272" class="body">dashboards, drill-down</text>
+
+  <rect x="329" y="316" width="212" height="94" class="platform"/>
+  <text x="350" y="350" class="box-title">Mobile-Friendly UI</text>
+  <text x="350" y="374" class="body">Incident intake, review,</text>
+  <text x="350" y="394" class="body">approvals, status</text>
+
+  <rect x="329" y="438" width="212" height="94" class="platform"/>
+  <text x="350" y="472" class="box-title">Conversational UI</text>
+  <text x="350" y="496" class="body">Prompt-based search,</text>
+  <text x="350" y="516" class="body">report generation</text>
+
+  <rect x="329" y="560" width="212" height="94" class="secure"/>
+  <text x="350" y="594" class="box-title">Identity and Access UI</text>
+  <text x="350" y="618" class="body">Roles, permissions,</text>
+  <text x="350" y="638" class="body">tenant context</text>
+
+  <rect x="329" y="682" width="212" height="126" class="component"/>
+  <text x="350" y="716" class="box-title">Admin Console</text>
+  <text x="350" y="740" class="body">Templates, source config,</text>
+  <text x="350" y="760" class="body">custom fields, mappings,</text>
+  <text x="350" y="780" class="body">tenant dashboards</text>
+
+  <rect x="614" y="182" width="198" height="104" class="platform"/>
+  <text x="636" y="218" class="box-title">API Gateway</text>
+  <text x="636" y="242" class="body">Routing, auth, tenant</text>
+  <text x="636" y="262" class="body">resolution, throttling</text>
+
+  <rect x="838" y="182" width="198" height="104" class="platform"/>
+  <text x="860" y="218" class="box-title">Ingestion Service</text>
+  <text x="860" y="242" class="body">Source monitoring, file</text>
+  <text x="860" y="262" class="body">movement, lifecycle</text>
+
+  <rect x="614" y="320" width="198" height="116" class="platform"/>
+  <text x="636" y="356" class="box-title">Validation Service</text>
+  <text x="636" y="380" class="body">Template schema checks,</text>
+  <text x="636" y="400" class="body">dry-run staging validation</text>
+
+  <rect x="838" y="320" width="198" height="116" class="platform"/>
+  <text x="860" y="356" class="box-title">Mapping Service</text>
+  <text x="860" y="380" class="body">AI suggestions, approved</text>
+  <text x="860" y="400" class="body">mapping reuse</text>
+
+  <rect x="614" y="470" width="198" height="116" class="platform"/>
+  <text x="636" y="506" class="box-title">Claims Service</text>
+  <text x="636" y="530" class="body">Claims, incidents, docs,</text>
+  <text x="636" y="550" class="body">notes, claimant data</text>
+
+  <rect x="838" y="470" width="198" height="116" class="platform"/>
+  <text x="860" y="506" class="box-title">Policy Service</text>
+  <text x="860" y="530" class="body">Policies, coverages,</text>
+  <text x="860" y="550" class="body">certificates, erosion</text>
+
+  <rect x="614" y="620" width="198" height="116" class="platform"/>
+  <text x="636" y="656" class="box-title">Reserve and Finance Service</text>
+  <text x="636" y="680" class="body">Reserves, payments,</text>
+  <text x="636" y="700" class="body">history, display logic</text>
+
+  <rect x="838" y="620" width="198" height="116" class="platform"/>
+  <text x="860" y="656" class="box-title">Workflow Service</text>
+  <text x="860" y="680" class="body">Tasks, approvals, alerts,</text>
+  <text x="860" y="700" class="body">escalations</text>
+
+  <rect x="614" y="770" width="198" height="116" class="platform"/>
+  <text x="636" y="806" class="box-title">Reporting Service</text>
+  <text x="636" y="830" class="body">Dashboards, charts, tables,</text>
+  <text x="636" y="850" class="body">OSHA, regulatory reports</text>
+
+  <rect x="838" y="770" width="198" height="116" class="platform"/>
+  <text x="860" y="806" class="box-title">Tenant Config Service</text>
+  <text x="860" y="830" class="body">Labels, custom fields,</text>
+  <text x="860" y="850" class="body">schemas, permissions</text>
+
+  <rect x="1108" y="194" width="244" height="94" class="data"/>
+  <text x="1130" y="228" class="box-title">Tenant Data Schemas</text>
+  <text x="1130" y="252" class="body">Separate schemas and</text>
+  <text x="1130" y="272" class="body">tables per tenant</text>
+
+  <rect x="1108" y="316" width="244" height="94" class="data"/>
+  <text x="1130" y="350" class="box-title">Document Store</text>
+  <text x="1130" y="374" class="body">Input files, attachments,</text>
+  <text x="1130" y="394" class="body">processed artifacts</text>
+
+  <rect x="1108" y="438" width="244" height="116" class="data"/>
+  <text x="1130" y="474" class="box-title">Metadata Repository</text>
+  <text x="1130" y="498" class="body">Templates, mappings,</text>
+  <text x="1130" y="518" class="body">staging schemas, labels,</text>
+  <text x="1130" y="538" class="body">custom fields</text>
+
+  <rect x="1108" y="582" width="244" height="116" class="platform"/>
+  <text x="1130" y="618" class="box-title">AI Services</text>
+  <text x="1130" y="642" class="body">OCR, extraction, mapping,</text>
+  <text x="1130" y="662" class="body">scoring, summarization</text>
+
+  <rect x="1108" y="726" width="244" height="116" class="data"/>
+  <text x="1130" y="762" class="box-title">Audit and Analytics Store</text>
+  <text x="1130" y="786" class="body">Validation logs, report</text>
+  <text x="1130" y="806" class="body">cache, file movement history</text>
+
+  <rect x="1108" y="870" width="244" height="116" class="secure"/>
+  <text x="1130" y="906" class="box-title">Identity and Access Store</text>
+  <text x="1130" y="930" class="body">Users, roles, permissions,</text>
+  <text x="1130" y="950" class="body">tenant access policies</text>
+
+  <rect x="1424" y="194" width="212" height="94" class="component"/>
+  <text x="1446" y="228" class="box-title">Carrier and TPA Systems</text>
+  <text x="1446" y="252" class="body">Claims, policy, reserve feeds</text>
+
+  <rect x="1424" y="316" width="212" height="94" class="component"/>
+  <text x="1446" y="350" class="box-title">FTP/SFTP Servers</text>
+  <text x="1446" y="374" class="body">Incoming, processed, error</text>
+
+  <rect x="1424" y="438" width="212" height="94" class="component"/>
+  <text x="1446" y="472" class="box-title">Email and Portal Systems</text>
+  <text x="1446" y="496" class="body">FNOL submissions and docs</text>
+
+  <rect x="1424" y="560" width="212" height="94" class="component"/>
+  <text x="1446" y="594" class="box-title">HR and Finance Systems</text>
+  <text x="1446" y="618" class="body">Employees, payments, refs</text>
+
+  <rect x="1424" y="682" width="212" height="94" class="warn"/>
+  <text x="1446" y="716" class="box-title">Regulatory Destinations</text>
+  <text x="1446" y="740" class="body">OSHA and compliance outputs</text>
+
+  <rect x="1424" y="804" width="212" height="94" class="component"/>
+  <text x="1446" y="838" class="box-title">Analytics Consumers</text>
+  <text x="1446" y="862" class="body">Executives, analysts, admins</text>
+
+  <path d="M256 242 L329 242" class="line"/>
+  <path d="M256 364 L329 364" class="line"/>
+  <path d="M256 486 L329 486" class="line"/>
+  <path d="M256 608 L329 608" class="line"/>
+  <path d="M256 744 L329 744" class="line dash"/>
+
+  <path d="M541 242 L614 242" class="line"/>
+  <path d="M541 364 L614 364" class="line"/>
+  <path d="M541 486 L614 242" class="line dash"/>
+  <path d="M541 608 L614 806" class="line dash"/>
+  <path d="M541 744 L838 828" class="line"/>
+
+  <path d="M812 234 L838 234" class="line"/>
+  <path d="M937 286 L937 320" class="line"/>
+  <path d="M812 378 L838 378" class="line"/>
+  <path d="M713 436 L713 470" class="line"/>
+  <path d="M937 436 L937 470" class="line"/>
+  <path d="M713 586 L713 620" class="line"/>
+  <path d="M937 586 L937 620" class="line"/>
+  <path d="M713 736 L713 770" class="line"/>
+  <path d="M937 736 L937 770" class="line"/>
+
+  <path d="M1036 234 L1108 234" class="line"/>
+  <path d="M1036 378 L1108 378" class="line"/>
+  <path d="M812 528 L1108 500" class="line dash"/>
+  <path d="M812 678 L1108 638" class="line dash"/>
+  <path d="M812 828 L1108 784" class="line"/>
+  <path d="M1036 828 L1108 928" class="line dash"/>
+
+  <path d="M1352 234 L1424 234" class="line dash"/>
+  <path d="M1424 364 L1036 234" class="line"/>
+  <path d="M1424 486 L838 234" class="line"/>
+  <path d="M1424 608 L614 678" class="line dash"/>
+  <path d="M1036 828 L1424 838" class="line"/>
+  <path d="M1036 828 L1424 716" class="line"/>
+
+  <text x="60" y="1042" class="small">Suggested implementation mapping: Angular for UI, .NET Core for API and business services, Python/FastAPI for AI services, MongoDB or mixed storage for documents and metadata, and tenant-isolated relational schemas for core transactional data.</text>
+</svg>

@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1080" viewBox="0 0 1680 1080" role="img" aria-labelledby="title desc">
+  <title id="title">RMIS Software System Diagram</title>
+  <desc id="desc">System diagram for a multi-tenant AI-driven RMIS platform showing users, channels, application services, data stores, AI services, integrations, and outputs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f2e8"/>
+      <stop offset="100%" stop-color="#e3edf2"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f7fafc"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="14" markerHeight="14" refX="11" refY="7" orient="auto">
+      <path d="M0,0 L14,7 L0,14 z" fill="#365b67"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #17313a; }
+      .title { font-size: 34px; font-weight: 700; }
+      .subtitle { font-size: 16px; fill: #49626a; }
+      .zone { fill: url(#card); stroke: #b2c2c8; stroke-width: 1.5; rx: 24; }
+      .box { fill: #ffffff; stroke: #71909a; stroke-width: 2; rx: 18; }
+      .accent { fill: #dcecf0; stroke: #5e808a; stroke-width: 2; rx: 18; }
+      .strong { fill: #cde2e8; stroke: #3f6774; stroke-width: 2.4; rx: 18; }
+      .data { fill: #efe8d7; stroke: #9b8660; stroke-width: 2; rx: 18; }
+      .warn { fill: #f6e3df; stroke: #b17166; stroke-width: 2; rx: 18; }
+      .zone-title { font-size: 20px; font-weight: 700; fill: #234651; }
+      .box-title { font-size: 18px; font-weight: 700; }
+      .body { font-size: 14px; fill: #405a63; }
+      .small { font-size: 13px; fill: #5b7278; }
+      .line { stroke: #365b67; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .dash { stroke-dasharray: 8 8; }
+    </style>
+  </defs>
+
+  <rect width="1680" height="1080" fill="url(#bg)"/>
+
+  <text x="64" y="62" class="title">RMIS Software System Diagram</text>
+  <text x="64" y="92" class="subtitle">Multi-tenant AI-driven risk management information system with configurable ingestion, claims processing, analytics, reporting, and compliance output</text>
+
+  <rect x="40" y="126" width="250" height="884" class="zone"/>
+  <rect x="320" y="126" width="290" height="884" class="zone"/>
+  <rect x="640" y="126" width="390" height="884" class="zone"/>
+  <rect x="1060" y="126" width="300" height="884" class="zone"/>
+  <rect x="1390" y="126" width="250" height="884" class="zone"/>
+
+  <text x="64" y="164" class="zone-title">Users and Channels</text>
+  <text x="344" y="164" class="zone-title">Experience and API</text>
+  <text x="664" y="164" class="zone-title">Core Platform Services</text>
+  <text x="1084" y="164" class="zone-title">Data and AI</text>
+  <text x="1414" y="164" class="zone-title">External Systems</text>
+
+  <rect x="62" y="196" width="206" height="108" class="box"/>
+  <text x="82" y="228" class="box-title">Business Users</text>
+  <text x="82" y="256" class="body">Risk managers, adjusters,</text>
+  <text x="82" y="276" class="body">safety teams, finance,</text>
+  <text x="82" y="296" class="body">leadership, compliance</text>
+
+  <rect x="62" y="332" width="206" height="108" class="box"/>
+  <text x="82" y="364" class="box-title">Ingestion Channels</text>
+  <text x="82" y="392" class="body">Email, portal, API,</text>
+  <text x="82" y="412" class="body">FTP/SFTP incoming,</text>
+  <text x="82" y="432" class="body">shared file drop</text>
+
+  <rect x="62" y="468" width="206" height="124" class="accent"/>
+  <text x="82" y="500" class="box-title">Input Types</text>
+  <text x="82" y="528" class="body">Claims, incidents, policy</text>
+  <text x="82" y="548" class="body">files, reserves, payments,</text>
+  <text x="82" y="568" class="body">documents, safety data</text>
+
+  <rect x="62" y="620" width="206" height="148" class="warn"/>
+  <text x="82" y="652" class="box-title">Tenant Variability</text>
+  <text x="82" y="680" class="body">Custom field labels,</text>
+  <text x="82" y="700" class="body">custom fields, tenant-</text>
+  <text x="82" y="720" class="body">specific templates and</text>
+  <text x="82" y="740" class="body">staging schemas</text>
+
+  <rect x="62" y="796" width="206" height="168" class="box"/>
+  <text x="82" y="828" class="box-title">Output Consumers</text>
+  <text x="82" y="856" class="body">Operations dashboards,</text>
+  <text x="82" y="876" class="body">risk reports, OSHA and</text>
+  <text x="82" y="896" class="body">regulatory outputs,</text>
+  <text x="82" y="916" class="body">executive summaries</text>
+
+  <rect x="344" y="196" width="242" height="108" class="strong"/>
+  <text x="364" y="228" class="box-title">Web and Mobile UI</text>
+  <text x="364" y="256" class="body">Tenant-aware forms, tables,</text>
+  <text x="364" y="276" class="body">dashboards, reserve views</text>
+
+  <rect x="344" y="332" width="242" height="108" class="strong"/>
+  <text x="364" y="364" class="box-title">Conversational AI UI</text>
+  <text x="364" y="392" class="body">Natural-language search,</text>
+  <text x="364" y="412" class="body">reports, status, insights</text>
+
+  <rect x="344" y="468" width="242" height="124" class="box"/>
+  <text x="364" y="500" class="box-title">API Gateway</text>
+  <text x="364" y="528" class="body">Authentication, tenant</text>
+  <text x="364" y="548" class="body">context, routing, rate limits</text>
+
+  <rect x="344" y="620" width="242" height="156" class="accent"/>
+  <text x="364" y="652" class="box-title">Admin Configuration UI</text>
+  <text x="364" y="680" class="body">Source setup, template</text>
+  <text x="364" y="700" class="body">registry, field labels, custom</text>
+  <text x="364" y="720" class="body">fields, staging schemas</text>
+
+  <rect x="344" y="804" width="242" height="160" class="box"/>
+  <text x="364" y="836" class="box-title">Export and Delivery</text>
+  <text x="364" y="864" class="body">CSV, PDF, dashboards,</text>
+  <text x="364" y="884" class="body">scheduled jobs, APIs,</text>
+  <text x="364" y="904" class="body">regulatory output feeds</text>
+
+  <rect x="664" y="196" width="342" height="108" class="strong"/>
+  <text x="686" y="228" class="box-title">Ingestion Orchestrator</text>
+  <text x="686" y="256" class="body">Polls incoming sources, tracks file lifecycle,</text>
+  <text x="686" y="276" class="body">moves files to processed or error locations</text>
+
+  <rect x="664" y="332" width="342" height="140" class="accent"/>
+  <text x="686" y="364" class="box-title">Validation and Mapping Service</text>
+  <text x="686" y="392" class="body">Template matching, staging dry-run validation,</text>
+  <text x="686" y="412" class="body">AI-suggested column mapping, import-error preview</text>
+  <text x="686" y="432" class="body">before actual load</text>
+
+  <rect x="664" y="500" width="342" height="124" class="accent"/>
+  <text x="686" y="532" class="box-title">Claims and RMIS Core Service</text>
+  <text x="686" y="560" class="body">Claims, incidents, policies, reserves,</text>
+  <text x="686" y="580" class="body">payments, tasks, notes, audit trail</text>
+
+  <rect x="664" y="652" width="342" height="124" class="accent"/>
+  <text x="686" y="684" class="box-title">Risk Intelligence Service</text>
+  <text x="686" y="712" class="body">Severity, fraud, compliance, operational</text>
+  <text x="686" y="732" class="body">scores and anomaly detection</text>
+
+  <rect x="664" y="804" width="342" height="160" class="strong"/>
+  <text x="686" y="836" class="box-title">Reporting and Compliance Service</text>
+  <text x="686" y="864" class="body">Dashboards, charts, tables, risk reports,</text>
+  <text x="686" y="884" class="body">OSHA, regulatory reports, scheduled delivery,</text>
+  <text x="686" y="904" class="body">conversational report generation</text>
+
+  <rect x="1084" y="196" width="252" height="108" class="data"/>
+  <text x="1104" y="228" class="box-title">Operational Data Store</text>
+  <text x="1104" y="256" class="body">Claims, incidents, policy,</text>
+  <text x="1104" y="276" class="body">reserve, payment records</text>
+
+  <rect x="1084" y="332" width="252" height="124" class="data"/>
+  <text x="1104" y="364" class="box-title">Document and File Store</text>
+  <text x="1104" y="392" class="body">Input files, attachments,</text>
+  <text x="1104" y="412" class="body">processed artifacts, exports</text>
+
+  <rect x="1084" y="484" width="252" height="156" class="data"/>
+  <text x="1104" y="516" class="box-title">Metadata Store</text>
+  <text x="1104" y="544" class="body">Tenant config, template schemas,</text>
+  <text x="1104" y="564" class="body">staging schemas, label overrides,</text>
+  <text x="1104" y="584" class="body">custom fields, mapping rules</text>
+
+  <rect x="1084" y="668" width="252" height="124" class="strong"/>
+  <text x="1104" y="700" class="box-title">AI Services</text>
+  <text x="1104" y="728" class="body">OCR, extraction, summarization,</text>
+  <text x="1104" y="748" class="body">mapping suggestions, chat</text>
+
+  <rect x="1084" y="820" width="252" height="144" class="data"/>
+  <text x="1104" y="852" class="box-title">Analytics and Audit Store</text>
+  <text x="1104" y="880" class="body">Dashboards cache, report data,</text>
+  <text x="1104" y="900" class="body">validation results, file movements</text>
+
+  <rect x="1414" y="196" width="202" height="108" class="box"/>
+  <text x="1434" y="228" class="box-title">Carrier and TPA</text>
+  <text x="1434" y="256" class="body">Claims feeds, policy</text>
+  <text x="1434" y="276" class="body">and reserve updates</text>
+
+  <rect x="1414" y="332" width="202" height="108" class="box"/>
+  <text x="1434" y="364" class="box-title">FTP and File Sources</text>
+  <text x="1434" y="392" class="body">Incoming, processed,</text>
+  <text x="1434" y="412" class="body">error folders</text>
+
+  <rect x="1414" y="468" width="202" height="108" class="box"/>
+  <text x="1434" y="500" class="box-title">Email and Portal</text>
+  <text x="1434" y="528" class="body">FNOL submissions,</text>
+  <text x="1434" y="548" class="body">documents, updates</text>
+
+  <rect x="1414" y="604" width="202" height="124" class="box"/>
+  <text x="1434" y="636" class="box-title">Reference Systems</text>
+  <text x="1434" y="664" class="body">HR, finance, safety,</text>
+  <text x="1434" y="684" class="body">regulatory code sets</text>
+
+  <rect x="1414" y="756" width="202" height="208" class="warn"/>
+  <text x="1434" y="788" class="box-title">Regulatory Destinations</text>
+  <text x="1434" y="816" class="body">OSHA logs, compliance</text>
+  <text x="1434" y="836" class="body">exports, client report</text>
+  <text x="1434" y="856" class="body">distribution endpoints,</text>
+  <text x="1434" y="876" class="body">scheduled recipients</text>
+
+  <path d="M268 250 L344 250" class="line"/>
+  <path d="M268 386 L344 522" class="line"/>
+  <path d="M268 530 L344 250" class="line dash"/>
+  <path d="M268 692 L344 698" class="line"/>
+
+  <path d="M586 250 L664 250" class="line"/>
+  <path d="M586 386 L664 386" class="line"/>
+  <path d="M586 530 L664 530" class="line"/>
+  <path d="M586 698 L664 402" class="line dash"/>
+  <path d="M586 884 L664 884" class="line"/>
+
+  <path d="M1006 250 L1084 250" class="line"/>
+  <path d="M1006 402 L1084 402" class="line"/>
+  <path d="M1006 562 L1084 250" class="line dash"/>
+  <path d="M1006 714 L1084 714" class="line"/>
+  <path d="M1006 884 L1084 892" class="line"/>
+
+  <path d="M1336 250 L1414 250" class="line dash"/>
+  <path d="M1414 386 L1336 386" class="line"/>
+  <path d="M1414 522 L1336 522" class="line"/>
+  <path d="M1414 666 L1336 666" class="line dash"/>
+  <path d="M1336 884 L1414 860" class="line"/>
+
+  <path d="M840 304 L840 332" class="line"/>
+  <path d="M840 472 L840 500" class="line"/>
+  <path d="M840 624 L840 652" class="line"/>
+  <path d="M840 776 L840 804" class="line"/>
+
+  <path d="M1210 304 L1210 332" class="line"/>
+  <path d="M1210 456 L1210 484" class="line"/>
+  <path d="M1210 640 L1210 668" class="line"/>
+  <path d="M1210 792 L1210 820" class="line"/>
+
+  <text x="68" y="1038" class="small">Suggested implementation alignment: Angular UI, .NET Core application and reporting APIs, Python/FastAPI AI services, LangGraph orchestration, MongoDB or mixed operational/document storage, GitHub Actions CI/CD.</text>
+</svg>

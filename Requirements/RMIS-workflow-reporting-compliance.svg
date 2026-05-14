@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">RMIS Reporting and Compliance Workflow</title>
+  <desc id="desc">Workflow for generating dashboards, risk reports, OSHA reports, and regulatory reports from RMIS data.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6f1e7"/>
+      <stop offset="100%" stop-color="#e2edf2"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#365964"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #173139; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #506970; }
+      .step { fill: #fff; stroke: #6f8f98; stroke-width: 2; rx: 18; }
+      .ai { fill: #dcecf0; stroke: #557984; stroke-width: 2; rx: 18; }
+      .ok { fill: #deeddc; stroke: #678867; stroke-width: 2; rx: 18; }
+      .decision { fill: #efe7d7; stroke: #917853; stroke-width: 2; }
+      .line { stroke: #365964; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .box-title { font-size: 17px; font-weight: 700; }
+      .body { font-size: 13px; fill: #415a62; }
+    </style>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <text x="60" y="58" class="title">RMIS Reporting and Compliance Workflow</text>
+  <text x="60" y="86" class="subtitle">How dashboards, tables, risk reports, OSHA, and regulatory outputs are produced</text>
+
+  <rect x="70" y="140" width="240" height="88" class="step"/>
+  <text x="92" y="174" class="box-title">1. Select Report Need</text>
+  <text x="92" y="198" class="body">UI, schedule, API, or chat request</text>
+
+  <rect x="370" y="140" width="250" height="88" class="step"/>
+  <text x="392" y="174" class="box-title">2. Resolve Tenant Context</text>
+  <text x="392" y="198" class="body">Labels, custom fields, permissions</text>
+
+  <rect x="680" y="140" width="260" height="88" class="step"/>
+  <text x="702" y="174" class="box-title">3. Gather Data</text>
+  <text x="702" y="198" class="body">Claims, incidents, reserves, safety</text>
+
+  <polygon points="1080,132 1200,184 1080,236 960,184" class="decision"/>
+  <text x="1019" y="178" class="box-title">Output type?</text>
+  <text x="1008" y="198" class="body">Dashboard or report path</text>
+
+  <rect x="1280" y="90" width="250" height="88" class="step"/>
+  <text x="1302" y="124" class="box-title">4A. Build Visual Layer</text>
+  <text x="1302" y="148" class="body">Charts, tables, KPIs, drill-down</text>
+
+  <rect x="1280" y="200" width="250" height="88" class="step"/>
+  <text x="1302" y="234" class="box-title">4B. Build Report Dataset</text>
+  <text x="1302" y="258" class="body">Rows, columns, filters, totals</text>
+
+  <rect x="120" y="360" width="260" height="96" class="ai"/>
+  <text x="142" y="396" class="box-title">5. AI Narrative Optional</text>
+  <text x="142" y="420" class="body">Summaries, trend explanation, alerts</text>
+
+  <polygon points="540,352 660,408 540,464 420,408" class="decision"/>
+  <text x="488" y="402" class="box-title">Compliance output?</text>
+  <text x="488" y="422" class="body">OSHA/regulatory rules apply</text>
+
+  <rect x="740" y="360" width="270" height="96" class="step"/>
+  <text x="762" y="396" class="box-title">6A. Standard Risk Output</text>
+  <text x="762" y="420" class="body">Dashboard, chart, table, risk report</text>
+
+  <rect x="1070" y="360" width="280" height="96" class="step"/>
+  <text x="1092" y="396" class="box-title">6B. Apply Compliance Rules</text>
+  <text x="1092" y="420" class="body">OSHA and regulatory formatting/logic</text>
+
+  <rect x="1410" y="360" width="150" height="96" class="ok"/>
+  <text x="1432" y="396" class="box-title">7. Validate</text>
+  <text x="1432" y="420" class="body">Check totals and rules</text>
+
+  <rect x="180" y="580" width="250" height="96" class="ok"/>
+  <text x="202" y="616" class="box-title">8. Deliver Dashboard</text>
+  <text x="202" y="640" class="body">Interactive UI and drill-down</text>
+
+  <rect x="520" y="580" width="250" height="96" class="ok"/>
+  <text x="542" y="616" class="box-title">9. Deliver Risk Report</text>
+  <text x="542" y="640" class="body">Ad-hoc, scheduled, API export</text>
+
+  <rect x="860" y="580" width="250" height="96" class="ok"/>
+  <text x="882" y="616" class="box-title">10. Deliver OSHA Output</text>
+  <text x="882" y="640" class="body">Logs and injury/illness reports</text>
+
+  <rect x="1200" y="580" width="270" height="96" class="ok"/>
+  <text x="1222" y="616" class="box-title">11. Deliver Regulatory Report</text>
+  <text x="1222" y="640" class="body">Compliance submissions and exports</text>
+
+  <path d="M310 184 L370 184" class="line"/>
+  <path d="M620 184 L680 184" class="line"/>
+  <path d="M940 184 L960 184" class="line"/>
+  <path d="M1200 184 L1280 134" class="line"/>
+  <path d="M1080 236 L1080 244 L1280 244" class="line"/>
+  <path d="M1405 178 L1405 360 L380 408" class="line"/>
+  <path d="M1405 288 L1405 360" class="line"/>
+  <path d="M380 408 L420 408" class="line"/>
+  <path d="M660 408 L740 408" class="line"/>
+  <path d="M540 464 L540 580 L430 628" class="line"/>
+  <path d="M660 408 L1070 408" class="line"/>
+  <path d="M1350 408 L1410 408" class="line"/>
+  <path d="M1485 456 L1485 580 L1110 628" class="line"/>
+  <path d="M1010 408 L1010 580" class="line"/>
+  <path d="M250 456 L250 580" class="line dash"/>
+  <path d="M540 464 L540 580" class="line"/>
+</svg>

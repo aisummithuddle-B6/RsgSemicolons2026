@@ -1,0 +1,31 @@
+:root[data-theme="sunset-ops"] {
+  --font-family-base: "Gill Sans", "Segoe UI", sans-serif;
+  --font-family-heading: "Gill Sans", "Segoe UI", sans-serif;
+  --color-text: #401d2b;
+  --color-text-muted: #7b6170;
+  --color-text-subtle: #604553;
+  --color-accent: #e76f51;
+  --color-accent-strong: #c9583d;
+  --color-on-accent: #fff6f1;
+  --color-danger: #b42318;
+  --color-surface: #fff8f5;
+  --color-surface-alt: #fff0ea;
+  --color-surface-overlay: rgba(255, 248, 245, 0.94);
+  --color-surface-overlay-strong: rgba(255, 241, 234, 0.9);
+  --color-page: #fff1ea;
+  --color-border: #f0c6b9;
+  --color-border-strong: #e6ac9b;
+  --color-divider: #f5d7cf;
+  --color-chip-bg: #ffe0d6;
+  --color-chip-text: #9a3d2a;
+  --color-selected: #fff2ec;
+  --color-nav-hover: #ffe4db;
+  --gradient-app:
+    radial-gradient(circle at top left, rgba(231, 111, 81, 0.22), transparent 28%),
+    radial-gradient(circle at bottom right, rgba(244, 162, 97, 0.24), transparent 28%),
+    linear-gradient(180deg, #fffaf8 0%, #fff1ea 100%);
+  --gradient-login:
+    radial-gradient(circle at top left, rgba(231, 111, 81, 0.28), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(244, 162, 97, 0.28), transparent 24%),
+    linear-gradient(180deg, #fff8f4 0%, #ffe8dc 100%);
+}

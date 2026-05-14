@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc">
+  <title id="title">RMIS Ingestion Workflow</title>
+  <desc id="desc">Workflow for AI-driven RMIS ingestion including source intake, schema validation, mapping suggestions, dry-run staging validation, and file movement.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f2e8"/>
+      <stop offset="100%" stop-color="#e4eef1"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#345864"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #173038; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #4f6970; }
+      .step { fill: #ffffff; stroke: #6e8b95; stroke-width: 2; rx: 18; }
+      .ai { fill: #dcecf0; stroke: #537883; stroke-width: 2; rx: 18; }
+      .decision { fill: #efe6d6; stroke: #907752; stroke-width: 2; }
+      .error { fill: #f6dfdb; stroke: #b16f65; stroke-width: 2; rx: 18; }
+      .ok { fill: #deeddc; stroke: #668865; stroke-width: 2; rx: 18; }
+      .line { stroke: #345864; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .dash { stroke-dasharray: 8 8; }
+      .box-title { font-size: 17px; font-weight: 700; }
+      .body { font-size: 13px; fill: #415960; }
+    </style>
+  </defs>
+  <rect width="1600" height="920" fill="url(#bg)"/>
+  <text x="60" y="58" class="title">RMIS Ingestion Workflow</text>
+  <text x="60" y="86" class="subtitle">From inbound source monitoring to validated RMIS record creation</text>
+
+  <rect x="60" y="140" width="200" height="84" class="step"/>
+  <text x="82" y="174" class="box-title">1. Detect Input</text>
+  <text x="82" y="198" class="body">Email, API, portal, FTP/SFTP</text>
+
+  <rect x="320" y="140" width="220" height="84" class="step"/>
+  <text x="342" y="174" class="box-title">2. Register File/Event</text>
+  <text x="342" y="198" class="body">Store tenant, source, timestamp</text>
+
+  <rect x="600" y="140" width="220" height="84" class="step"/>
+  <text x="622" y="174" class="box-title">3. Classify Input</text>
+  <text x="622" y="198" class="body">Structured vs unstructured</text>
+
+  <polygon points="930,132 1040,182 930,232 820,182" class="decision"/>
+  <text x="875" y="176" class="box-title">Structured?</text>
+  <text x="867" y="196" class="body">Schema-aware path</text>
+
+  <rect x="1120" y="80" width="240" height="84" class="step"/>
+  <text x="1142" y="114" class="box-title">4A. Template Detection</text>
+  <text x="1142" y="138" class="body">Find expected template/schema</text>
+
+  <rect x="1120" y="190" width="240" height="84" class="step"/>
+  <text x="1142" y="224" class="box-title">4B. OCR + Extraction</text>
+  <text x="1142" y="248" class="body">For unstructured documents</text>
+
+  <rect x="60" y="340" width="220" height="92" class="step"/>
+  <text x="82" y="376" class="box-title">5. Template Schema Validation</text>
+  <text x="82" y="400" class="body">Exact match, warning, or fail</text>
+
+  <rect x="340" y="340" width="240" height="92" class="ai"/>
+  <text x="362" y="376" class="box-title">6. AI Mapping Suggestion</text>
+  <text x="362" y="400" class="body">Suggest source-to-staging columns</text>
+
+  <polygon points="700,332 820,386 700,440 580,386" class="decision"/>
+  <text x="651" y="380" class="box-title">Mapping accepted?</text>
+  <text x="645" y="400" class="body">User or rule-approved</text>
+
+  <rect x="900" y="340" width="250" height="92" class="step"/>
+  <text x="922" y="376" class="box-title">7. Dry-Run Staging Validation</text>
+  <text x="922" y="400" class="body">No import, detect import errors</text>
+
+  <polygon points="1270,332 1390,386 1270,440 1150,386" class="decision"/>
+  <text x="1218" y="380" class="box-title">Validation passed?</text>
+  <text x="1212" y="400" class="body">Tenant staging schema</text>
+
+  <rect x="60" y="560" width="220" height="92" class="error"/>
+  <text x="82" y="596" class="box-title">8A. Route to Error</text>
+  <text x="82" y="620" class="body">Move to error/rejected folder</text>
+
+  <rect x="340" y="560" width="240" height="92" class="step"/>
+  <text x="362" y="596" class="box-title">8B. Extract + Normalize</text>
+  <text x="362" y="620" class="body">Standard fields and custom fields</text>
+
+  <rect x="640" y="560" width="220" height="92" class="ai"/>
+  <text x="662" y="596" class="box-title">9. AI Review</text>
+  <text x="662" y="620" class="body">Anomalies, missing data, summary</text>
+
+  <rect x="920" y="560" width="220" height="92" class="ok"/>
+  <text x="942" y="596" class="box-title">10. Create RMIS Record</text>
+  <text x="942" y="620" class="body">Claim, incident, docs, reserves</text>
+
+  <rect x="1200" y="560" width="250" height="92" class="ok"/>
+  <text x="1222" y="596" class="box-title">11. Move File to Processed</text>
+  <text x="1222" y="620" class="body">Persist audit trail and status</text>
+
+  <rect x="700" y="760" width="250" height="92" class="step"/>
+  <text x="722" y="796" class="box-title">12. Trigger Downstream Work</text>
+  <text x="722" y="820" class="body">Scoring, workflow, dashboards</text>
+
+  <path d="M260 182 L320 182" class="line"/>
+  <path d="M540 182 L600 182" class="line"/>
+  <path d="M820 182 L820 182" class="line"/>
+  <path d="M1040 182 L1120 122" class="line"/>
+  <path d="M930 232 L930 232 L1120 232" class="line"/>
+
+  <path d="M1240 164 L1240 340 L280 340" class="line dash"/>
+  <path d="M1240 274 L1240 340" class="line dash"/>
+  <path d="M280 386 L340 386" class="line"/>
+  <path d="M580 386 L580 386" class="line"/>
+  <path d="M820 386 L900 386" class="line"/>
+  <path d="M1150 386 L1150 386" class="line"/>
+
+  <path d="M700 440 L700 560 L580 606" class="line"/>
+  <path d="M1270 440 L1270 560 L280 606" class="line"/>
+  <path d="M1390 386 L1450 386 L1450 606" class="line"/>
+
+  <path d="M580 606 L640 606" class="line"/>
+  <path d="M860 606 L920 606" class="line"/>
+  <path d="M1140 606 L1200 606" class="line"/>
+  <path d="M1030 652 L1030 760 L950 806" class="line dash"/>
+</svg>

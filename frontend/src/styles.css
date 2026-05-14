@@ -1,0 +1,118 @@
+@import "./themes/theme-corporate.css";
+@import "./themes/theme-vibrant-colorful.css";
+@import "./themes/theme-sober.css";
+@import "./themes/theme-fresh.css";
+@import "./themes/theme-retro.css";
+@import "./themes/theme-midnight-professional.css";
+@import "./themes/theme-sandstone.css";
+@import "./themes/theme-forest-ledger.css";
+@import "./themes/theme-sunset-ops.css";
+@import "./themes/theme-ice-glass.css";
+
+:root {
+  --font-family-base: "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-family-heading: "Segoe UI", Tahoma, Arial, sans-serif;
+  --font-size-body: 16px;
+  --font-size-small: 0.875rem;
+  --font-size-label: 0.78rem;
+  --font-size-title: 2rem;
+  --font-size-hero: 3rem;
+  --line-height-base: 1.5;
+
+  --color-text: #0f172a;
+  --color-text-muted: #64748b;
+  --color-text-subtle: #475569;
+  --color-accent: #0f766e;
+  --color-accent-strong: #115e59;
+  --color-on-accent: #ffffff;
+  --color-danger: #b91c1c;
+  --color-surface: #ffffff;
+  --color-surface-alt: #f7fafc;
+  --color-surface-overlay: rgba(255, 255, 255, 0.92);
+  --color-surface-overlay-strong: rgba(255, 255, 255, 0.9);
+  --color-page: #eef3f8;
+  --color-border: #d8e1eb;
+  --color-border-strong: #cad5e2;
+  --color-divider: #e5eaf1;
+  --color-chip-bg: #e6fffa;
+  --color-chip-text: #115e59;
+  --color-selected: #f0fdfa;
+  --color-nav-hover: #dff6f4;
+
+  --gradient-app:
+    radial-gradient(circle at top left, rgba(14, 116, 144, 0.18), transparent 32%),
+    linear-gradient(180deg, #f4f7fb 0%, #eef3f8 100%);
+  --gradient-login:
+    radial-gradient(circle at top left, rgba(13, 148, 136, 0.22), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(59, 130, 246, 0.2), transparent 26%),
+    linear-gradient(180deg, #f4f9fb 0%, #edf2f7 100%);
+
+  --shadow-panel: 0 16px 44px rgba(15, 23, 42, 0.08);
+  --shadow-soft: 0 8px 24px rgba(15, 23, 42, 0.07);
+  --blur-overlay: blur(10px);
+  --radius-card: 18px;
+  --radius-large: 22px;
+  --radius-medium: 16px;
+  --radius-small: 12px;
+  --border-width: 1px;
+
+  --icon-workspace: "⌂";
+  --icon-dashboard: "◫";
+  --icon-users: "◉";
+  --icon-roles: "◇";
+}
+
+html,
+body {
+  margin: 0;
+  min-height: 100%;
+  font-family: var(--font-family-base);
+  font-size: var(--font-size-body);
+  line-height: var(--line-height-base);
+  color: var(--color-text);
+  background: var(--color-page);
+}
+
+body {
+  transition:
+    background 180ms ease,
+    color 180ms ease,
+    font-family 180ms ease;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-family-heading);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+input,
+select,
+textarea,
+table,
+th,
+td,
+a,
+div,
+section,
+aside,
+article {
+  transition:
+    color 180ms ease,
+    background-color 180ms ease,
+    border-color 180ms ease,
+    box-shadow 180ms ease;
+}

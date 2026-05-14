@@ -1,0 +1,32 @@
+:root[data-theme="ice-glass"] {
+  --font-family-base: "Arial", "Segoe UI", sans-serif;
+  --font-family-heading: "Arial", "Segoe UI", sans-serif;
+  --color-text: #17304a;
+  --color-text-muted: #64829f;
+  --color-text-subtle: #4b6781;
+  --color-accent: #38bdf8;
+  --color-accent-strong: #0ea5e9;
+  --color-on-accent: #082032;
+  --color-danger: #dc2626;
+  --color-surface: rgba(255, 255, 255, 0.78);
+  --color-surface-alt: rgba(239, 249, 255, 0.82);
+  --color-surface-overlay: rgba(255, 255, 255, 0.72);
+  --color-surface-overlay-strong: rgba(241, 249, 255, 0.74);
+  --color-page: #e6f5ff;
+  --color-border: rgba(145, 189, 220, 0.6);
+  --color-border-strong: rgba(112, 166, 204, 0.72);
+  --color-divider: rgba(182, 217, 240, 0.7);
+  --color-chip-bg: rgba(206, 238, 255, 0.9);
+  --color-chip-text: #0c6d98;
+  --color-selected: rgba(222, 244, 255, 0.88);
+  --color-nav-hover: rgba(219, 243, 255, 0.88);
+  --gradient-app:
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.24), transparent 28%),
+    linear-gradient(180deg, #f7fcff 0%, #e6f5ff 100%);
+  --gradient-login:
+    radial-gradient(circle at top left, rgba(56, 189, 248, 0.26), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(125, 211, 252, 0.28), transparent 24%),
+    linear-gradient(180deg, #f7fcff 0%, #ddf1ff 100%);
+  --shadow-panel: 0 18px 40px rgba(23, 48, 74, 0.1);
+  --blur-overlay: blur(16px);
+}

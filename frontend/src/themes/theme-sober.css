@@ -1,0 +1,32 @@
+:root[data-theme="sober"] {
+  --font-family-base: Georgia, "Times New Roman", serif;
+  --font-family-heading: Georgia, "Times New Roman", serif;
+  --font-size-body: 15px;
+  --color-text: #232629;
+  --color-text-muted: #6b6f74;
+  --color-text-subtle: #51565b;
+  --color-accent: #505a64;
+  --color-accent-strong: #38414a;
+  --color-on-accent: #ffffff;
+  --color-danger: #8b2f2f;
+  --color-surface: #fcfcfb;
+  --color-surface-alt: #f6f5f2;
+  --color-surface-overlay: rgba(252, 252, 251, 0.94);
+  --color-surface-overlay-strong: rgba(247, 246, 243, 0.92);
+  --color-page: #f0efec;
+  --color-border: #d8d5ce;
+  --color-border-strong: #c6c1b6;
+  --color-divider: #e7e3db;
+  --color-chip-bg: #ebe8e1;
+  --color-chip-text: #4c5359;
+  --color-selected: #f3f1ec;
+  --color-nav-hover: #ece9e2;
+  --gradient-app:
+    radial-gradient(circle at top left, rgba(96, 106, 115, 0.12), transparent 28%),
+    linear-gradient(180deg, #f7f6f3 0%, #f0efec 100%);
+  --gradient-login:
+    radial-gradient(circle at top left, rgba(96, 106, 115, 0.14), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(166, 150, 120, 0.14), transparent 24%),
+    linear-gradient(180deg, #f8f7f4 0%, #efeee8 100%);
+  --shadow-panel: 0 12px 28px rgba(35, 38, 41, 0.07);
+}

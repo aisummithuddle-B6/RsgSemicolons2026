@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1680" height="1040" viewBox="0 0 1680 1040" role="img" aria-labelledby="title desc">
+  <title id="title">RMIS Data Flow Diagram - Ingestion and Validation</title>
+  <desc id="desc">Data flow diagram for ingestion, template matching, AI mapping, and dry-run staging validation.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f2e8"/>
+      <stop offset="100%" stop-color="#e3edf1"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#355963"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #173139; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #516971; }
+      .entity { fill: #ffffff; stroke: #6f8f98; stroke-width: 2; rx: 18; }
+      .process { fill: #dbecef; stroke: #557983; stroke-width: 2.5; rx: 28; }
+      .store { fill: #efe7d7; stroke: #917753; stroke-width: 2; rx: 10; }
+      .line { stroke: #355963; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .label { font-size: 12px; fill: #3f5760; }
+      .box-title { font-size: 17px; font-weight: 700; }
+      .body { font-size: 13px; fill: #425a63; }
+    </style>
+  </defs>
+  <rect width="1680" height="1040" fill="url(#bg)"/>
+  <text x="60" y="58" class="title">RMIS Data Flow Diagram - Ingestion and Validation</text>
+  <text x="60" y="86" class="subtitle">Detailed view of how inbound files are validated and prepared for RMIS import</text>
+
+  <rect x="60" y="180" width="240" height="100" class="entity"/>
+  <text x="82" y="216" class="box-title">Inbound Sources</text>
+  <text x="82" y="242" class="body">Email, FTP/SFTP, API, portal</text>
+
+  <rect x="360" y="150" width="270" height="120" class="process"/>
+  <text x="390" y="192" class="box-title">P1. Ingestion Listener</text>
+  <text x="390" y="218" class="body">Detects files and source events</text>
+
+  <rect x="700" y="150" width="290" height="120" class="process"/>
+  <text x="730" y="192" class="box-title">P2. Template Recognition</text>
+  <text x="730" y="218" class="body">Matches input to predefined template schema</text>
+
+  <rect x="1060" y="150" width="290" height="120" class="process"/>
+  <text x="1090" y="192" class="box-title">P3. AI Mapping Suggestion</text>
+  <text x="1090" y="218" class="body">Suggests source-to-staging column mappings</text>
+
+  <rect x="1410" y="180" width="210" height="100" class="entity"/>
+  <text x="1432" y="216" class="box-title">Admin Reviewer</text>
+  <text x="1432" y="242" class="body">Accepts or overrides mappings</text>
+
+  <rect x="360" y="410" width="270" height="120" class="process"/>
+  <text x="390" y="452" class="box-title">P4. Dry-Run Staging Validation</text>
+  <text x="390" y="478" class="body">Checks import errors without loading data</text>
+
+  <rect x="700" y="410" width="290" height="120" class="process"/>
+  <text x="730" y="452" class="box-title">P5. Validation Result Builder</text>
+  <text x="730" y="478" class="body">Creates pass/warn/fail outputs and error lists</text>
+
+  <rect x="1060" y="410" width="290" height="120" class="process"/>
+  <text x="1090" y="452" class="box-title">P6. Import Preparation</text>
+  <text x="1090" y="478" class="body">Prepares normalized payload for RMIS core</text>
+
+  <rect x="1410" y="410" width="210" height="100" class="entity"/>
+  <text x="1432" y="446" class="box-title">RMIS Core</text>
+  <text x="1432" y="472" class="body">Receives approved payload</text>
+
+  <rect x="120" y="760" width="250" height="90" class="store"/>
+  <text x="146" y="796" class="box-title">D1. File Store</text>
+  <text x="146" y="820" class="body">Incoming, processed, error</text>
+
+  <rect x="430" y="760" width="250" height="90" class="store"/>
+  <text x="456" y="796" class="box-title">D2. Template Registry</text>
+  <text x="456" y="820" class="body">Template schemas and versions</text>
+
+  <rect x="740" y="760" width="250" height="90" class="store"/>
+  <text x="766" y="796" class="box-title">D3. Staging Schema Registry</text>
+  <text x="766" y="820" class="body">Tenant-specific staging schemas</text>
+
+  <rect x="1050" y="760" width="250" height="90" class="store"/>
+  <text x="1076" y="796" class="box-title">D4. Mapping Rule Store</text>
+  <text x="1076" y="820" class="body">Historical and approved mappings</text>
+
+  <rect x="1360" y="760" width="250" height="90" class="store"/>
+  <text x="1386" y="796" class="box-title">D5. Validation Audit Store</text>
+  <text x="1386" y="820" class="body">Schema, staging, and import preview logs</text>
+
+  <path d="M300 230 L360 210" class="line"/>
+  <text x="304" y="198" class="label">Files and source metadata</text>
+
+  <path d="M630 210 L700 210" class="line"/>
+  <text x="640" y="198" class="label">Detected columns and file profile</text>
+
+  <path d="M990 210 L1060 210" class="line"/>
+  <text x="1002" y="198" class="label">Template context and source columns</text>
+
+  <path d="M1350 210 L1410 230" class="line"/>
+  <text x="1360" y="198" class="label">Suggested mappings and confidence</text>
+
+  <path d="M1410 280 L1210 410" class="line"/>
+  <text x="1280" y="360" class="label">Approved or overridden mappings</text>
+
+  <path d="M495 270 L495 410" class="line"/>
+  <text x="506" y="342" class="label">Structured payload candidates</text>
+
+  <path d="M630 470 L700 470" class="line"/>
+  <text x="642" y="458" class="label">Import errors, warnings, pass/fail</text>
+
+  <path d="M990 470 L1060 470" class="line"/>
+  <text x="1002" y="458" class="label">Approved validation results</text>
+
+  <path d="M1350 470 L1410 460" class="line"/>
+  <text x="1358" y="446" class="label">Import-ready normalized payload</text>
+
+  <path d="M430 270 L250 760" class="line"/>
+  <text x="208" y="480" class="label">File lifecycle and movement</text>
+
+  <path d="M845 270 L555 760" class="line"/>
+  <text x="610" y="510" class="label">Template lookups and matches</text>
+
+  <path d="M845 530 L865 760" class="line"/>
+  <text x="878" y="654" class="label">Staging validation rules used</text>
+
+  <path d="M1205 270 L1175 760" class="line"/>
+  <text x="1186" y="520" class="label">Mapping suggestions and approvals</text>
+
+  <path d="M845 530 L1485 760" class="line"/>
+  <text x="1180" y="682" class="label">Validation results and dry-run audit</text>
+</svg>

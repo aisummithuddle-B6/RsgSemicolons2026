@@ -1,0 +1,33 @@
+:root[data-theme="retro"] {
+  --font-family-base: "Lucida Console", "Courier New", monospace;
+  --font-family-heading: "Trebuchet MS", "Lucida Console", monospace;
+  --font-size-body: 15px;
+  --color-text: #3a1f0f;
+  --color-text-muted: #7a5d4b;
+  --color-text-subtle: #5d4638;
+  --color-accent: #c96f34;
+  --color-accent-strong: #a4531f;
+  --color-on-accent: #fff8ec;
+  --color-danger: #9b2c2c;
+  --color-surface: #fff7e7;
+  --color-surface-alt: #fcefd6;
+  --color-surface-overlay: rgba(255, 247, 231, 0.94);
+  --color-surface-overlay-strong: rgba(252, 239, 214, 0.92);
+  --color-page: #f7ead1;
+  --color-border: #dfc49d;
+  --color-border-strong: #cfa774;
+  --color-divider: #ead7b3;
+  --color-chip-bg: #f6deb8;
+  --color-chip-text: #7b3f18;
+  --color-selected: #fbefdb;
+  --color-nav-hover: #f5e0be;
+  --gradient-app:
+    radial-gradient(circle at top left, rgba(201, 111, 52, 0.2), transparent 28%),
+    linear-gradient(180deg, #fff8e9 0%, #f7ead1 100%);
+  --gradient-login:
+    radial-gradient(circle at top left, rgba(201, 111, 52, 0.24), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(111, 78, 55, 0.2), transparent 24%),
+    linear-gradient(180deg, #fff7e6 0%, #f6e1bd 100%);
+  --shadow-panel: 0 14px 30px rgba(122, 63, 24, 0.1);
+  --radius-card: 14px;
+}

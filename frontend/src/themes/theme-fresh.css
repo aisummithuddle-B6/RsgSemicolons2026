@@ -1,0 +1,32 @@
+:root[data-theme="fresh"] {
+  --font-family-base: "Calibri", "Segoe UI", sans-serif;
+  --font-family-heading: "Calibri", "Segoe UI", sans-serif;
+  --color-text: #103b34;
+  --color-text-muted: #5b7d77;
+  --color-text-subtle: #40635d;
+  --color-accent: #18a999;
+  --color-accent-strong: #118275;
+  --color-on-accent: #ffffff;
+  --color-danger: #c2410c;
+  --color-surface: #fbfffe;
+  --color-surface-alt: #f1fbf8;
+  --color-surface-overlay: rgba(251, 255, 254, 0.93);
+  --color-surface-overlay-strong: rgba(244, 255, 251, 0.9);
+  --color-page: #edf9f6;
+  --color-border: #cfe9e2;
+  --color-border-strong: #b8ddd4;
+  --color-divider: #e0f0eb;
+  --color-chip-bg: #ddf7f1;
+  --color-chip-text: #0f6a60;
+  --color-selected: #ebfbf7;
+  --color-nav-hover: #def7f1;
+  --gradient-app:
+    radial-gradient(circle at top left, rgba(24, 169, 153, 0.2), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(129, 236, 197, 0.22), transparent 28%),
+    linear-gradient(180deg, #f8fffd 0%, #edf9f6 100%);
+  --gradient-login:
+    radial-gradient(circle at top left, rgba(24, 169, 153, 0.24), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(129, 236, 197, 0.26), transparent 24%),
+    linear-gradient(180deg, #f7fffd 0%, #e8faf4 100%);
+  --shadow-panel: 0 18px 42px rgba(17, 130, 117, 0.09);
+}

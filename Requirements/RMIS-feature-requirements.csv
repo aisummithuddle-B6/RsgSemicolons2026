@@ -1,0 +1,132 @@
+module,feature,category,requirement_summary,priority,source
+Tenant Configuration and Metadata,Tenant-specific display names,Cross-Cutting,Each tenant must be able to rename standard entity fields for forms tables reports exports APIs and dashboards,High,Discussed requirement
+Tenant Configuration and Metadata,Tenant-specific custom fields,Cross-Cutting,Each tenant must be able to configure custom fields per supported entity with metadata and validation rules,High,Discussed requirement
+Tenant Configuration and Metadata,Tenant-aware UI rendering,Cross-Cutting,System must render labels visibility and custom fields according to tenant configuration,High,Discussed requirement
+Data Ingestion and Source Integration,Multi-source ingestion,Cross-Cutting,System must ingest data from email API portal FTP/SFTP and shared file locations,High,Discussed requirement
+Data Ingestion and Source Integration,Client-specific ingestion setup,Cross-Cutting,Each client or tenant may have different configured ingestion systems and source rules,High,Discussed requirement
+Data Ingestion and Source Integration,FTP incoming monitoring,Cross-Cutting,System must monitor tenant-specific FTP or SFTP incoming folders for new files,High,Discussed requirement
+Data Ingestion and Source Integration,Processed file movement,Cross-Cutting,Successfully processed files must be moved to tenant-specific processed folders,High,Discussed requirement
+Data Ingestion and Source Integration,Error file routing,Cross-Cutting,Invalid or failed files must be moved to error or rejected locations,High,Discussed requirement
+Template Mapping and Staging Validation,Template schema registry,Cross-Cutting,System must maintain predefined template schemas and versions for supported file layouts,High,Discussed requirement
+Template Mapping and Staging Validation,Template schema validation,Cross-Cutting,System must validate whether inbound structured file schema matches approved template schema,High,Discussed requirement
+Template Mapping and Staging Validation,Schema match result,Cross-Cutting,System must support exact match compatible match with warnings and failed match results,High,Discussed requirement
+Template Mapping and Staging Validation,Tenant-specific staging schemas,Cross-Cutting,Staging table schemas may vary per tenant and source system,High,Discussed requirement
+Template Mapping and Staging Validation,Dry-run staging validation,Cross-Cutting,System must validate import errors against staging schema without importing the data,High,Discussed requirement
+Template Mapping and Staging Validation,AI-assisted column mapping,Cross-Cutting,System must intelligently suggest mappings from inbound columns to target staging columns,High,Discussed requirement
+Template Mapping and Staging Validation,Mapping approval flow,Cross-Cutting,Users must be able to accept reject or override suggested mappings,High,Discussed requirement
+Template Mapping and Staging Validation,Reusable mapping rules,Cross-Cutting,Approved mappings should be reusable for future files from same tenant source or template,Medium,Discussed requirement
+Claims and Incident Management,Web intake portal,Claim management features,Provide web-based intake for claims and incidents,High,RMIS-features.csv
+Claims and Incident Management,Multi-level hierarchy,Claim management features,Support organizational hierarchy across tenant structures,High,RMIS-features.csv
+Claims and Incident Management,TPA outbound and inbound interface,Claim management features,Exchange claim and related data with TPA systems,Medium,RMIS-features.csv
+Claims and Incident Management,Carrier outbound and inbound interface,Claim management features,Exchange claim and policy data with insurance carriers,Medium,RMIS-features.csv
+Claims and Incident Management,Claim handling quality audit automation,Claim management features,Automate claim quality review workflows and controls,Medium,RMIS-features.csv
+Claims and Incident Management,Return-to-work automation,Claim management features,Support return-to-work workflows and status tracking,Medium,RMIS-features.csv
+Claims and Incident Management,Predictive modeling,Claim management features,Use analytics to identify claim severity cost or recovery trends,High,RMIS-features.csv
+Claims and Incident Management,Adjuster notes,Claim self-administration,Store and manage adjuster notes within the claim record,High,RMIS-features.csv
+Claims and Incident Management,Paperless files,Claim self-administration,Maintain digital claim files and supporting documents,High,RMIS-features.csv
+Claims and Incident Management,ISO integration,Claim self-administration,Integrate with ISO services for validation and intelligence,Medium,RMIS-features.csv
+Claims and Incident Management,EDI reporting,Claim self-administration,Support EDI-based outbound and inbound reporting,Medium,RMIS-features.csv
+Claims and Incident Management,Incident intake including mobile app,Claim self-administration,Allow incident intake from desktop and mobile capable experiences,High,RMIS-features.csv
+Claims and Incident Management,General Liability,Claim management features,Support general liability claims and exposures,High,RMIS-features.csv
+Claims and Incident Management,Property,Claim management features,Support property claims and loss tracking,High,RMIS-features.csv
+Claims and Incident Management,Auto,Claim management features,Support auto claims incidents and related exposures,High,RMIS-features.csv
+Claims and Incident Management,Workers compensation,Claim self-administration,Support workers compensation administration across jurisdictions,High,RMIS-features.csv
+Claims and Incident Management,Claim record creation,Discussed requirement,System must create structured claim and incident records from validated inbound data,High,Discussed requirement
+Policy and Coverage Management,Policy listing,Policy Management,Maintain policy inventories and summary policy records,High,RMIS-features.csv
+Policy and Coverage Management,Policy details,Policy Management,Store detailed policy terms limits dates and coverage information,High,RMIS-features.csv
+Policy and Coverage Management,Underwriting,Policy Management,Support underwriting data and related risk evaluation,Medium,RMIS-features.csv
+Policy and Coverage Management,Certificate issuance,Policy Management,Create and issue insurance certificates from policy information,Medium,RMIS-features.csv
+Policy and Coverage Management,Certificate tracking,Policy Management,Track certificate requests issuance status and expirations,Medium,RMIS-features.csv
+Policy and Coverage Management,Ability to attach mono-line and multi-line,Policy Management,Support attachment of mono-line and multi-line coverages to policy records,Medium,RMIS-features.csv
+Policy and Coverage Management,System generated policy tower maps,Policy Management,Visualize layered policy structures and towers,Medium,RMIS-features.csv
+Policy and Coverage Management,Ability to model various policy terms,Policy Management,Model policy terms structures and scenarios,Medium,RMIS-features.csv
+Policy and Coverage Management,Coverage gaps and overlaps,Policy Management,Identify coverage gaps and overlaps across policies,Medium,RMIS-features.csv
+Policy and Coverage Management,Policy erosion,Metrics and Calculations,Track depletion of policy limits over time,Medium,RMIS-features.csv
+Policy and Coverage Management,Deductible reimbursement tracking,Policy Management,Track deductible reimbursement balances and status,Medium,RMIS-features.csv
+Reserve and Financial Management,Reserve analysis,Claim self-administration,Provide tools for analyzing and managing claim reserves,High,RMIS-features.csv
+Reserve and Financial Management,Reserve amount display,Discussed requirement,Model must display reserve amount based on imported user or derived financial inputs,High,Discussed requirement
+Reserve and Financial Management,Reserve history and movement,Discussed requirement,Model must display reserve history reserve type and reserve movement in screens reports and dashboards,High,Discussed requirement
+Reserve and Financial Management,Submit AP transactions for Payment,Claim self-administration,Create and submit accounts payable transactions tied to claims,Medium,RMIS-features.csv
+Reserve and Financial Management,Check writing or ACH,Claim self-administration,Support claim payment processing by check and ACH,Medium,RMIS-features.csv
+Reserve and Financial Management,Positive pay,Claim self-administration,Support bank positive pay controls,Low,RMIS-features.csv
+Risk Intelligence and Scoring,Severity score,Discussed requirement,Generate severity score from claim and financial inputs,High,Discussed requirement
+Risk Intelligence and Scoring,Fraud score,Discussed requirement,Generate fraud score from anomalies inconsistencies and historical patterns,High,Discussed requirement
+Risk Intelligence and Scoring,Compliance score,Discussed requirement,Generate compliance risk score based on deadlines and missing data,High,Discussed requirement
+Risk Intelligence and Scoring,Operational risk score,Discussed requirement,Generate operational risk score based on delays and processing quality,High,Discussed requirement
+Risk Intelligence and Scoring,Overall risk score,Discussed requirement,Generate overall prioritization score or risk band from component scores,High,Discussed requirement
+Risk Intelligence and Scoring,Anomaly detection,Discussed requirement,AI should identify unusual patterns and potential fraud or data issues,High,Discussed requirement
+Workflow and Task Management,Triggered workflow available,Workflow Features,Launch workflow based on system events or rule conditions,High,RMIS-features.csv
+Workflow and Task Management,User configured workflow,Workflow Features,Allow business users to configure workflow logic,Medium,RMIS-features.csv
+Workflow and Task Management,Graphical workflow designer,Workflow Features,Provide a visual workflow design interface,Medium,RMIS-features.csv
+Workflow and Task Management,Approval processes available,Workflow Features,Support formal workflow approvals,High,RMIS-features.csv
+Workflow and Task Management,User configured approval processes,Workflow Features,Allow users to configure approval routing,Medium,RMIS-features.csv
+Workflow and Task Management,Inbound e-mail triggered workflow,Workflow Features,Trigger workflows from inbound emails,Low,RMIS-features.csv
+Workflow and Task Management,Task assignments,Workflow Available Functions,Create and assign tasks to users or teams,High,RMIS-features.csv
+Workflow and Task Management,Email alerts,Workflow Available Functions,Send workflow and event-driven alerts,High,RMIS-features.csv
+Workflow and Task Management,Outbound messages,Workflow Available Functions,Generate outbound messages to users or systems,Medium,RMIS-features.csv
+Workflow and Task Management,Outbound reports,Workflow Available Functions,Send reports as part of workflow or schedule,Medium,RMIS-features.csv
+Workflow and Task Management,Field updates,Workflow Available Functions,Update record fields from workflow actions,Medium,RMIS-features.csv
+Workflow and Task Management,Add new records,Workflow Available Functions,Create new records through workflow logic,Medium,RMIS-features.csv
+Workflow and Task Management,Launch Web-services,Workflow Available Functions,Call APIs or web services from workflow,Medium,RMIS-features.csv
+Workflow and Task Management,Escalation routing,Discussed requirement,High-risk claims must be escalated to supervisor SIU legal or compliance teams,High,Discussed requirement
+Dashboards Analytics and Reporting,Dashboards available,Dashboards & Analytics,Provide dashboard views for claims risk safety and operations,High,RMIS-features.csv
+Dashboards Analytics and Reporting,Graphical dashboard builder,Dashboards & Analytics,Allow users to build dashboards visually,Medium,RMIS-features.csv
+Dashboards Analytics and Reporting,Drill down capabilities,Dashboards & Analytics,Allow users to drill into underlying data records,High,RMIS-features.csv
+Dashboards Analytics and Reporting,Custom data views,Dashboards & Analytics,Allow users to create personalized data views,Medium,RMIS-features.csv
+Dashboards Analytics and Reporting,Integrated business intelligence,Dashboards & Analytics,Provide embedded BI and management insight,Medium,RMIS-features.csv
+Dashboards Analytics and Reporting,Integrated ad-hoc analytics,Dashboards & Analytics,Allow ad-hoc analysis without only fixed reports,Medium,RMIS-features.csv
+Dashboards Analytics and Reporting,Real-time analytics platform,Dashboards & Analytics,Support near-real-time analytics and monitoring,Medium,RMIS-features.csv
+Dashboards Analytics and Reporting,Geographic mapping widgets and GPS capabilities,Dashboards & Analytics,Support map-based visualization and geographic analysis,Low,RMIS-features.csv
+Dashboards Analytics and Reporting,Dashboard and report generation,Discussed requirement,Generate dashboards charts tables risk reports OSHA reports and regulatory reports,High,Discussed requirement
+Dashboards Analytics and Reporting,Integrated report writer,Reporting,Provide built-in report authoring tools,High,RMIS-features.csv
+Dashboards Analytics and Reporting,As of date reporting,Reporting,Generate historical point-in-time reports,Medium,RMIS-features.csv
+Dashboards Analytics and Reporting,Automatic scheduling of reports,Reporting,Schedule recurring reports automatically,High,RMIS-features.csv
+Dashboards Analytics and Reporting,Ability to schedule and burst report pages to recipients,Reporting,Distribute scheduled report outputs to recipients,Medium,RMIS-features.csv
+Dashboards Analytics and Reporting,Searchable PDF reports,Reporting,Produce searchable PDF outputs,Medium,RMIS-features.csv
+Dashboards Analytics and Reporting,Ability to download to Excel and PDF,Reporting,Allow exports to Excel and PDF,High,RMIS-features.csv
+Dashboards Analytics and Reporting,Standard OSHA reports and logs,Reporting,Generate standard OSHA logs and reports,High,RMIS-features.csv
+Dashboards Analytics and Reporting,NCCI reporting,Reporting,Support NCCI reporting requirements,Medium,RMIS-features.csv
+Dashboards Analytics and Reporting,OSHA and regulatory reporting,Discussed requirement,Generate OSHA and other regulatory compliance reports from system data,High,Discussed requirement
+Environmental Health and Safety,Incident reporting,Environmental Health and Safety,Capture and manage incident reports,High,RMIS-features.csv
+Environmental Health and Safety,Accident or Illness investigation,Environmental Health and Safety,Support accident injury and illness investigations,High,RMIS-features.csv
+Environmental Health and Safety,Root cause analysis,Environmental Health and Safety,Track root causes and contributing factors,Medium,RMIS-features.csv
+Environmental Health and Safety,Safety observation reporting,Environmental Health and Safety,Record safety observations and follow-up items,Medium,RMIS-features.csv
+Environmental Health and Safety,Anonymous web-based reporting,Environmental Health and Safety,Allow anonymous submission of concerns or incidents,Low,RMIS-features.csv
+Environmental Health and Safety,Behavioral based safety observation,Environmental Health and Safety,Track behavior-based safety observations,Low,RMIS-features.csv
+Environmental Health and Safety,SDS tracking,Environmental Health and Safety,Manage safety data sheets and hazardous material records,Low,RMIS-features.csv
+Environmental Health and Safety,Corrective actions management,Environmental Health and Safety,Track corrective actions owners and deadlines,Medium,RMIS-features.csv
+Environmental Health and Safety,Track training and certifications,Environmental Health and Safety,Maintain training and certification status,Medium,RMIS-features.csv
+Environmental Health and Safety,COPE tracking,Environmental Health and Safety,Track construction occupancy protection and exposure data,Low,RMIS-features.csv
+Environmental Health and Safety,DART rates and incident rates per exposure,Environmental Health and Safety,Calculate DART and related incident rates,Medium,RMIS-features.csv
+Additional Risk Modules,Fleet or vehicle management,Additional Modules,Manage fleet assets and vehicle-related exposures,Low,RMIS-features.csv
+Additional Risk Modules,Asset management,Additional Modules,Track insured or operational assets,Low,RMIS-features.csv
+Additional Risk Modules,Contract management,Additional Modules,Store and manage contracts and related risk documentation,Low,RMIS-features.csv
+Additional Risk Modules,Litigation management,Additional Modules,Track litigation matters and legal status,Medium,RMIS-features.csv
+Additional Risk Modules,Bonds,Additional Modules,Support bond-related tracking and records,Low,RMIS-features.csv
+Additional Risk Modules,MMSEA,Additional Modules,Support Medicare Medicaid and SCHIP Extension Act workflows,Medium,RMIS-features.csv
+Conversational AI and User Experience,Conversational claim search,Discussed requirement,Users must be able to query claims and statuses in natural language,High,Discussed requirement
+Conversational AI and User Experience,Conversational reporting,Discussed requirement,Users must be able to request reports dashboards and summaries in natural language,High,Discussed requirement
+Conversational AI and User Experience,Mobile-ready access,Efficiency Tools,System should provide mobile-ready access for supported modules and functions,Medium,RMIS-features.csv
+Conversational AI and User Experience,Global search from Home screen,Efficiency Tools,Provide broad cross-record search from the home screen,Medium,RMIS-features.csv
+Security Audit and Operational Controls,Ingestion audit trail,Discussed requirement,System must persist source file metadata movement history schema validation staging validation mapping outcomes and processing status,High,Discussed requirement
+Security Audit and Operational Controls,Idempotent file processing,Discussed requirement,System should prevent duplicate processing of the same file where configured,Medium,Discussed requirement
+Security Audit and Operational Controls,Tenant-aware access control,Discussed requirement,System must enforce tenant-specific visibility and data isolation for records and configuration,High,Discussed requirement
+Security Audit and Operational Controls,Admin persona access,Discussed requirement,System must support an Admin persona that can manage tenant configuration field labels custom fields source systems templates staging schemas mappings users roles permissions dashboards and audit visibility,High,Discussed requirement
+Security Audit and Operational Controls,Operations-team persona access,Discussed requirement,System must support an Operations-Team persona that can monitor inbound files review validation results manage processing exceptions oversee workflows and run operational dashboards and reports,High,Discussed requirement
+Security Audit and Operational Controls,Support-team persona access,Discussed requirement,System must support a Support-Team persona that can review ingestion issues schema mismatches staging validation errors mapping exceptions audit logs and system support diagnostics without unnecessary business-data modification rights,High,Discussed requirement
+Security Audit and Operational Controls,Adjuster persona access,Discussed requirement,System must support an Adjuster persona that can view and update assigned claims incidents reserves notes tasks documents and claim-related workflows according to role permissions,High,Discussed requirement
+Security Audit and Operational Controls,Employee-supervisor persona access,Discussed requirement,System must support an Employee-Supervisor persona that can submit incidents review employee claim status where permitted provide supervisory details and respond to follow-up actions or document requests,Medium,Discussed requirement
+Security Audit and Operational Controls,Custom roles and permissions,Discussed requirement,System must support configurable custom roles and permission sets so each tenant can define access by persona module feature action entity and data scope,High,Discussed requirement
+Security Audit and Operational Controls,Persona-based screen visibility,Discussed requirement,System must show screens menus actions dashboards and reports based on persona-specific permissions and tenant configuration,High,Discussed requirement
+Security Audit and Operational Controls,Persona-based data permissions,Discussed requirement,System must enforce persona-based create read update delete approve export and configure permissions at module feature entity and record scope,High,Discussed requirement
+Security Audit and Operational Controls,Separate tenant data tables and schemas,Discussed requirement,System must store data for different tenants in separate tables and use separate schemas to strengthen tenant-level data isolation security and operational separation,High,Discussed requirement
+Tenant Configuration and Metadata,Test-tenant simulation environment,Discussed requirement,System must support a test-tenant that can be used to simulate the software system safely with sample configurations and sample data ingestion for all supported entities of the test client,High,Discussed requirement
+Tenant Configuration and Metadata,Test data creation,Discussed requirement,System must support creation and management of reusable test data sets for non-production tenant simulation across supported entities,High,Discussed requirement
+Tenant Configuration and Metadata,Bulk import of users of various personas,Discussed requirement,System must support bulk import of users for various personas including admin operations-team support-team adjuster employee-supervisor and custom roles,High,Discussed requirement
+Data Ingestion and Source Integration,Sample data ingestion for test-client entities,Discussed requirement,System must support sample data ingestion for all supported entities of a designated test client so end-to-end simulation can be performed without using production tenant data,High,Discussed requirement
+Data Ingestion and Source Integration,Test data ingestion,Discussed requirement,System must support ingestion of test data into a non-production test-tenant for supported entities,High,Discussed requirement
+Data Ingestion and Source Integration,Programmatic test data ingestion screen,Discussed requirement,System must provide a screen where users can select predefined data files for various entities and submit them programmatically for ingestion testing,High,Discussed requirement
+Data Ingestion and Source Integration,Test data ingestion configuration screen and entities,Discussed requirement,System must provide a screen and supporting data entities to define ingestion configurations for test data files including file type entity target template source settings and execution options,High,Discussed requirement
+Data Ingestion and Source Integration,Scheduled test data ingestion,Discussed requirement,System must support scheduled ingestion of predefined test data files at configured times for simulation and regression purposes,Medium,Discussed requirement
+Dashboards Analytics and Reporting,Admin dashboard for overall and tenant-wise reporting,Discussed requirement,System must provide an Admin dashboard that shows various reports charts and overall summary views across the platform as well as tenant-wise views with drill-down capability into tenant and underlying record-level details,High,Discussed requirement
+Dashboards Analytics and Reporting,Report definitions and scheduled report generations,Discussed requirement,System must support configurable report definitions and scheduled report generation for dashboards risk reports OSHA outputs regulatory outputs and tenant-specific reporting needs,High,Discussed requirement

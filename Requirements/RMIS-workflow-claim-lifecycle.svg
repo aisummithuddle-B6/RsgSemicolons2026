@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc">
+  <title id="title">RMIS Claim Lifecycle Workflow</title>
+  <desc id="desc">Workflow for claim handling in the RMIS from intake through scoring, assignment, reserve display, investigation, and closure.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f7f4ea"/>
+      <stop offset="100%" stop-color="#e6eef0"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#365863"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #183139; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #506870; }
+      .step { fill: #fff; stroke: #6f8f98; stroke-width: 2; rx: 18; }
+      .ai { fill: #dcecf0; stroke: #547984; stroke-width: 2; rx: 18; }
+      .ok { fill: #dcecd9; stroke: #688867; stroke-width: 2; rx: 18; }
+      .decision { fill: #efe6d6; stroke: #917753; stroke-width: 2; }
+      .line { stroke: #365863; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .box-title { font-size: 17px; font-weight: 700; }
+      .body { font-size: 13px; fill: #435b63; }
+    </style>
+  </defs>
+  <rect width="1600" height="920" fill="url(#bg)"/>
+  <text x="60" y="58" class="title">RMIS Claim Lifecycle Workflow</text>
+  <text x="60" y="86" class="subtitle">Operational flow from claim creation to closure and reporting</text>
+
+  <rect x="60" y="130" width="220" height="88" class="step"/>
+  <text x="82" y="164" class="box-title">1. Create Claim Record</text>
+  <text x="82" y="188" class="body">From ingestion or manual entry</text>
+
+  <rect x="340" y="130" width="230" height="88" class="step"/>
+  <text x="362" y="164" class="box-title">2. Normalize Claim Data</text>
+  <text x="362" y="188" class="body">Policy, incident, claimant, docs</text>
+
+  <rect x="630" y="130" width="230" height="88" class="ai"/>
+  <text x="652" y="164" class="box-title">3. Risk Scoring</text>
+  <text x="652" y="188" class="body">Severity, fraud, compliance, ops</text>
+
+  <rect x="920" y="130" width="230" height="88" class="step"/>
+  <text x="942" y="164" class="box-title">4. Display Reserves</text>
+  <text x="942" y="188" class="body">Current reserve, type, history</text>
+
+  <polygon points="1270,122 1390,174 1270,226 1150,174" class="decision"/>
+  <text x="1225" y="168" class="box-title">High-risk claim?</text>
+  <text x="1218" y="188" class="body">Based on score/rules</text>
+
+  <rect x="60" y="330" width="220" height="96" class="step"/>
+  <text x="82" y="366" class="box-title">5A. Standard Queue</text>
+  <text x="82" y="390" class="body">Routine adjuster assignment</text>
+
+  <rect x="340" y="330" width="240" height="96" class="ok"/>
+  <text x="362" y="366" class="box-title">5B. Escalated Queue</text>
+  <text x="362" y="390" class="body">Supervisor, SIU, legal, compliance</text>
+
+  <rect x="640" y="330" width="230" height="96" class="step"/>
+  <text x="662" y="366" class="box-title">6. Work Tasks Created</text>
+  <text x="662" y="390" class="body">Assignments, SLAs, reminders</text>
+
+  <rect x="930" y="330" width="240" height="96" class="ai"/>
+  <text x="952" y="366" class="box-title">7. AI Claim Review</text>
+  <text x="952" y="390" class="body">Missing docs, anomalies, next step</text>
+
+  <rect x="1230" y="330" width="250" height="96" class="step"/>
+  <text x="1252" y="366" class="box-title">8. Adjust Reserve/Status</text>
+  <text x="1252" y="390" class="body">Update reserve and workflow state</text>
+
+  <rect x="60" y="560" width="250" height="96" class="step"/>
+  <text x="82" y="596" class="box-title">9. Investigation / Review</text>
+  <text x="82" y="620" class="body">Notes, payments, reserve movement</text>
+
+  <polygon points="460,552 580,608 460,664 340,608" class="decision"/>
+  <text x="405" y="602" class="box-title">More action needed?</text>
+  <text x="426" y="622" class="body">Pending tasks/approvals</text>
+
+  <rect x="700" y="560" width="250" height="96" class="step"/>
+  <text x="722" y="596" class="box-title">10. Generate Outputs</text>
+  <text x="722" y="620" class="body">Dashboards, charts, risk reports</text>
+
+  <rect x="1010" y="560" width="250" height="96" class="step"/>
+  <text x="1032" y="596" class="box-title">11. Compliance Reporting</text>
+  <text x="1032" y="620" class="body">OSHA, regulatory, audit export</text>
+
+  <rect x="1320" y="560" width="220" height="96" class="ok"/>
+  <text x="1342" y="596" class="box-title">12. Close Claim</text>
+  <text x="1342" y="620" class="body">Resolution and final status</text>
+
+  <path d="M280 174 L340 174" class="line"/>
+  <path d="M570 174 L630 174" class="line"/>
+  <path d="M860 174 L920 174" class="line"/>
+  <path d="M1150 174 L1150 174" class="line"/>
+  <path d="M1270 226 L1270 330 L580 378" class="line"/>
+  <path d="M1390 174 L1480 174 L1480 378" class="line"/>
+  <path d="M280 378 L640 378" class="line"/>
+  <path d="M580 378 L640 378" class="line"/>
+  <path d="M870 378 L930 378" class="line"/>
+  <path d="M1170 378 L1230 378" class="line"/>
+  <path d="M1355 426 L1355 560 L310 608" class="line"/>
+  <path d="M310 608 L340 608" class="line"/>
+  <path d="M580 608 L700 608" class="line"/>
+  <path d="M950 608 L1010 608" class="line"/>
+  <path d="M1260 608 L1320 608" class="line"/>
+  <path d="M460 664 L460 760 L180 760 L180 656" class="line"/>
+</svg>

@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="980" viewBox="0 0 1600 980" role="img" aria-labelledby="title desc">
+  <title id="title">AI-Driven RMIS Visual Architecture</title>
+  <desc id="desc">A layered architecture diagram for an AI-driven risk management information system showing inputs, ingestion, core platform, user experience, and outputs.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f5f1e8"/>
+      <stop offset="100%" stop-color="#dfe9e3"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f7faf8"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#385a4f"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #1f2f2a; }
+      .title { font-size: 34px; font-weight: 700; letter-spacing: 0.3px; }
+      .subtitle { font-size: 16px; fill: #49635a; }
+      .section { font-size: 20px; font-weight: 700; fill: #26453c; }
+      .box-title { font-size: 18px; font-weight: 700; }
+      .box-body { font-size: 14px; fill: #415750; }
+      .small { font-size: 13px; fill: #5a7068; }
+      .panel { fill: url(#panel); stroke: #a8bdb4; stroke-width: 1.5; rx: 24; }
+      .box { fill: #ffffff; stroke: #6f9487; stroke-width: 2; rx: 18; }
+      .accent { fill: #e3f0ea; stroke: #5f8376; stroke-width: 2; rx: 18; }
+      .strong { fill: #d6e8df; stroke: #45695d; stroke-width: 2.5; rx: 18; }
+      .output { fill: #f3ead6; stroke: #9f8152; stroke-width: 2; rx: 18; }
+      .line { stroke: #385a4f; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .dash { stroke-dasharray: 8 8; }
+    </style>
+  </defs>
+
+  <rect width="1600" height="980" fill="url(#bg)"/>
+
+  <text x="72" y="70" class="title">AI-Driven RMIS Visual Architecture</text>
+  <text x="72" y="102" class="subtitle">From unstructured claim intake to risk scoring, workflow automation, conversational access, and reporting</text>
+
+  <rect x="52" y="138" width="300" height="734" class="panel"/>
+  <rect x="390" y="138" width="300" height="734" class="panel"/>
+  <rect x="728" y="138" width="410" height="734" class="panel"/>
+  <rect x="1176" y="138" width="372" height="734" class="panel"/>
+
+  <text x="76" y="176" class="section">Inputs</text>
+  <text x="414" y="176" class="section">AI Intake</text>
+  <text x="752" y="176" class="section">Core RMIS Platform</text>
+  <text x="1200" y="176" class="section">Experience and Outputs</text>
+
+  <rect x="76" y="214" width="252" height="124" class="box"/>
+  <text x="98" y="246" class="box-title">Unstructured Inputs</text>
+  <text x="98" y="274" class="box-body">Email, PDF, scanned image,</text>
+  <text x="98" y="294" class="box-body">handwritten form, attachments,</text>
+  <text x="98" y="314" class="box-body">loss notices, intake packets</text>
+
+  <rect x="76" y="372" width="252" height="124" class="box"/>
+  <text x="98" y="404" class="box-title">Structured Sources</text>
+  <text x="98" y="432" class="box-body">Carrier feeds, TPA systems,</text>
+  <text x="98" y="452" class="box-body">policy records, HR, finance,</text>
+  <text x="98" y="472" class="box-body">EDI, portal submissions</text>
+
+  <rect x="76" y="530" width="252" height="124" class="box"/>
+  <text x="98" y="562" class="box-title">Context Data</text>
+  <text x="98" y="590" class="box-body">Exposure data, locations,</text>
+  <text x="98" y="610" class="box-body">historical claims, safety logs,</text>
+  <text x="98" y="630" class="box-body">benchmark and external data</text>
+
+  <rect x="76" y="688" width="252" height="148" class="accent"/>
+  <text x="98" y="720" class="box-title">Primary Goal</text>
+  <text x="98" y="748" class="box-body">Convert fragmented intake</text>
+  <text x="98" y="768" class="box-body">into structured, risk-aware,</text>
+  <text x="98" y="788" class="box-body">workflow-ready RMIS records</text>
+
+  <rect x="414" y="214" width="252" height="124" class="strong"/>
+  <text x="436" y="246" class="box-title">Ingestion Layer</text>
+  <text x="436" y="274" class="box-body">Omnichannel intake, file capture,</text>
+  <text x="436" y="294" class="box-body">metadata logging, source tracking,</text>
+  <text x="436" y="314" class="box-body">document routing</text>
+
+  <rect x="414" y="372" width="252" height="152" class="strong"/>
+  <text x="436" y="404" class="box-title">AI Extraction and Normalization</text>
+  <text x="436" y="432" class="box-body">OCR, document classification,</text>
+  <text x="436" y="452" class="box-body">field extraction, entity matching,</text>
+  <text x="436" y="472" class="box-body">duplicate detection, confidence</text>
+  <text x="436" y="492" class="box-body">scoring and validation</text>
+
+  <rect x="414" y="558" width="252" height="124" class="accent"/>
+  <text x="436" y="590" class="box-title">AI Review Agents</text>
+  <text x="436" y="618" class="box-body">Missing data checks, anomaly</text>
+  <text x="436" y="638" class="box-body">detection, triage suggestions,</text>
+  <text x="436" y="658" class="box-body">recommended next actions</text>
+
+  <rect x="414" y="716" width="252" height="120" class="box"/>
+  <text x="436" y="748" class="box-title">Structured RMIS Record</text>
+  <text x="436" y="776" class="box-body">Claim, incident, policy,</text>
+  <text x="436" y="796" class="box-body">document links, extracted fields</text>
+
+  <rect x="752" y="214" width="362" height="122" class="strong"/>
+  <text x="776" y="246" class="box-title">Core Data Layer</text>
+  <text x="776" y="274" class="box-body">Claims, incidents, policies, coverages, exposures,</text>
+  <text x="776" y="294" class="box-body">payments, reserves, notes, tasks, users, documents</text>
+
+  <rect x="752" y="370" width="362" height="146" class="accent"/>
+  <text x="776" y="402" class="box-title">Risk Intelligence Layer</text>
+  <text x="776" y="430" class="box-body">Severity score, fraud score, compliance score,</text>
+  <text x="776" y="450" class="box-body">operational risk score, anomaly detection,</text>
+  <text x="776" y="470" class="box-body">root-cause insight, recommended actions</text>
+
+  <rect x="752" y="550" width="362" height="146" class="accent"/>
+  <text x="776" y="582" class="box-title">Workflow and Case Management</text>
+  <text x="776" y="610" class="box-body">Assignment, queues, SLA tracking, escalation,</text>
+  <text x="776" y="630" class="box-body">approvals, supervisor review, SIU/legal routing</text>
+
+  <rect x="752" y="730" width="362" height="106" class="box"/>
+  <text x="776" y="762" class="box-title">Analytics and Reporting</text>
+  <text x="776" y="790" class="box-body">Dashboards, ad-hoc reports, scheduled outputs,</text>
+  <text x="776" y="810" class="box-body">portfolio monitoring and leadership insight</text>
+
+  <rect x="1200" y="214" width="324" height="136" class="box"/>
+  <text x="1224" y="246" class="box-title">User Experience</text>
+  <text x="1224" y="274" class="box-body">Angular web app, mobile app, role-based</text>
+  <text x="1224" y="294" class="box-body">views for claims, risk, safety, compliance,</text>
+  <text x="1224" y="314" class="box-body">and leadership users</text>
+
+  <rect x="1200" y="384" width="324" height="136" class="strong"/>
+  <text x="1224" y="416" class="box-title">Conversational AI Assistant</text>
+  <text x="1224" y="444" class="box-body">Natural-language search, claim lookup,</text>
+  <text x="1224" y="464" class="box-body">status updates, report generation,</text>
+  <text x="1224" y="484" class="box-body">next-step guidance</text>
+
+  <rect x="1200" y="554" width="324" height="148" class="output"/>
+  <text x="1224" y="586" class="box-title">Operational Outputs</text>
+  <text x="1224" y="614" class="box-body">Alerts, tasks, escalations, fraud flags,</text>
+  <text x="1224" y="634" class="box-body">missing document requests, workflow actions</text>
+
+  <rect x="1200" y="736" width="324" height="100" class="output"/>
+  <text x="1224" y="768" class="box-title">Business Outputs</text>
+  <text x="1224" y="796" class="box-body">Dashboards, KPIs, trend reports,</text>
+  <text x="1224" y="816" class="box-body">leadership visibility</text>
+
+  <path d="M328 276 L414 276" class="line"/>
+  <path d="M328 434 L414 434" class="line"/>
+  <path d="M328 592 L414 592" class="line"/>
+  <path d="M540 338 L540 372" class="line"/>
+  <path d="M540 524 L540 558" class="line"/>
+  <path d="M540 682 L540 716" class="line"/>
+  <path d="M666 776 L752 776" class="line"/>
+  <path d="M934 336 L934 370" class="line"/>
+  <path d="M934 516 L934 550" class="line"/>
+  <path d="M934 696 L934 730" class="line"/>
+  <path d="M1114 276 L1200 276" class="line"/>
+  <path d="M1362 350 L1362 384" class="line"/>
+  <path d="M1362 520 L1362 554" class="line"/>
+  <path d="M1362 702 L1362 736" class="line"/>
+
+  <path d="M1114 444 C1160 444 1160 452 1200 452" class="line dash"/>
+  <path d="M1114 624 C1160 624 1160 622 1200 622" class="line dash"/>
+  <path d="M1114 783 C1160 783 1160 786 1200 786" class="line dash"/>
+
+  <text x="82" y="918" class="small">Suggested stack: Angular for UI, .NET Core for RMIS APIs and workflow, Python/FastAPI for AI services, LangGraph for orchestration, MongoDB for document-heavy storage.</text>
+  <text x="82" y="942" class="small">Risk scores typically include severity, fraud, compliance, and operational risk, which drive routing, escalation, and reporting.</text>
+</svg>

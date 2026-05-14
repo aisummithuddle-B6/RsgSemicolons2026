@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="920" viewBox="0 0 1600 920" role="img" aria-labelledby="title desc">
+  <title id="title">RMIS Tenant Configuration Workflow</title>
+  <desc id="desc">Workflow for configuring tenant-specific field labels, custom fields, ingestion sources, template schemas, and staging schemas.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f6f2e8"/>
+      <stop offset="100%" stop-color="#e5eef1"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#365963"/>
+    </marker>
+    <style>
+      text { font-family: "Segoe UI", Arial, sans-serif; fill: #173039; }
+      .title { font-size: 30px; font-weight: 700; }
+      .subtitle { font-size: 15px; fill: #506970; }
+      .step { fill: #fff; stroke: #708f99; stroke-width: 2; rx: 18; }
+      .accent { fill: #dcecf0; stroke: #547984; stroke-width: 2; rx: 18; }
+      .ok { fill: #deeddc; stroke: #678867; stroke-width: 2; rx: 18; }
+      .decision { fill: #efe7d6; stroke: #917852; stroke-width: 2; }
+      .line { stroke: #365963; stroke-width: 3; fill: none; marker-end: url(#arrow); }
+      .box-title { font-size: 17px; font-weight: 700; }
+      .body { font-size: 13px; fill: #425a63; }
+    </style>
+  </defs>
+  <rect width="1600" height="920" fill="url(#bg)"/>
+  <text x="60" y="58" class="title">RMIS Tenant Configuration Workflow</text>
+  <text x="60" y="86" class="subtitle">How tenant-specific metadata and ingestion rules are configured</text>
+
+  <rect x="70" y="130" width="240" height="88" class="step"/>
+  <text x="92" y="164" class="box-title">1. Open Tenant Admin</text>
+  <text x="92" y="188" class="body">Select tenant and config domain</text>
+
+  <rect x="370" y="130" width="250" height="88" class="step"/>
+  <text x="392" y="164" class="box-title">2. Choose Config Area</text>
+  <text x="392" y="188" class="body">Fields, sources, schemas, reports</text>
+
+  <polygon points="790,122 920,174 790,226 660,174" class="decision"/>
+  <text x="732" y="168" class="box-title">Which config?</text>
+  <text x="704" y="188" class="body">Metadata or ingestion path</text>
+
+  <rect x="1030" y="70" width="260" height="88" class="accent"/>
+  <text x="1052" y="104" class="box-title">3A. Field Configuration</text>
+  <text x="1052" y="128" class="body">Labels, visibility, required flags</text>
+
+  <rect x="1030" y="180" width="260" height="88" class="accent"/>
+  <text x="1052" y="214" class="box-title">3B. Ingestion Configuration</text>
+  <text x="1052" y="238" class="body">Sources, templates, staging schemas</text>
+
+  <rect x="90" y="330" width="260" height="96" class="step"/>
+  <text x="112" y="366" class="box-title">4A. Set Display Names</text>
+  <text x="112" y="390" class="body">Rename standard fields per tenant</text>
+
+  <rect x="410" y="330" width="260" height="96" class="step"/>
+  <text x="432" y="366" class="box-title">4B. Add Custom Fields</text>
+  <text x="432" y="390" class="body">Entity, type, rules, searchability</text>
+
+  <rect x="730" y="330" width="270" height="96" class="step"/>
+  <text x="752" y="366" class="box-title">4C. Register Source Systems</text>
+  <text x="752" y="390" class="body">Email, API, FTP/SFTP, file drops</text>
+
+  <rect x="1060" y="330" width="270" height="96" class="step"/>
+  <text x="1082" y="366" class="box-title">4D. Define Template Schemas</text>
+  <text x="1082" y="390" class="body">Columns, versions, validation rules</text>
+
+  <rect x="1390" y="330" width="160" height="96" class="step"/>
+  <text x="1412" y="366" class="box-title">4E. Define</text>
+  <text x="1412" y="390" class="body">Staging schema</text>
+
+  <rect x="180" y="550" width="280" height="96" class="accent"/>
+  <text x="202" y="586" class="box-title">5. Save Metadata and Rules</text>
+  <text x="202" y="610" class="body">Persist tenant-specific configuration</text>
+
+  <rect x="530" y="550" width="280" height="96" class="accent"/>
+  <text x="552" y="586" class="box-title">6. Test Validation and Mapping</text>
+  <text x="552" y="610" class="body">Sample file, schema check, AI mapping</text>
+
+  <polygon points="980,542 1110,598 980,654 850,598" class="decision"/>
+  <text x="934" y="592" class="box-title">Results acceptable?</text>
+  <text x="926" y="612" class="body">Fix issues or publish</text>
+
+  <rect x="1220" y="550" width="260" height="96" class="ok"/>
+  <text x="1242" y="586" class="box-title">7A. Publish Configuration</text>
+  <text x="1242" y="610" class="body">Tenant can use new settings</text>
+
+  <rect x="1220" y="700" width="260" height="96" class="step"/>
+  <text x="1242" y="736" class="box-title">7B. Revise Configuration</text>
+  <text x="1242" y="760" class="body">Adjust labels, rules, or schema</text>
+
+  <path d="M310 174 L370 174" class="line"/>
+  <path d="M620 174 L660 174" class="line"/>
+  <path d="M920 174 L1030 114" class="line"/>
+  <path d="M790 226 L790 226 L1030 224" class="line"/>
+  <path d="M1160 158 L1160 330 L350 378" class="line"/>
+  <path d="M1160 268 L1160 330" class="line"/>
+  <path d="M350 378 L410 378" class="line"/>
+  <path d="M670 378 L730 378" class="line"/>
+  <path d="M1000 378 L1060 378" class="line"/>
+  <path d="M1330 378 L1390 378" class="line"/>
+  <path d="M1470 426 L1470 550 L460 598" class="line"/>
+  <path d="M460 598 L530 598" class="line"/>
+  <path d="M810 598 L850 598" class="line"/>
+  <path d="M1110 598 L1220 598" class="line"/>
+  <path d="M980 654 L980 748 L1220 748" class="line"/>
+  <path d="M1350 700 L1350 796 L320 796 L320 646" class="line"/>
+</svg>

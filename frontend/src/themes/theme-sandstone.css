@@ -1,0 +1,31 @@
+:root[data-theme="sandstone"] {
+  --font-family-base: "Verdana", Geneva, sans-serif;
+  --font-family-heading: "Verdana", Geneva, sans-serif;
+  --font-size-body: 15px;
+  --color-text: #3b3127;
+  --color-text-muted: #7b6e60;
+  --color-text-subtle: #5f5347;
+  --color-accent: #b77945;
+  --color-accent-strong: #915b2f;
+  --color-on-accent: #fff9f4;
+  --color-danger: #b45309;
+  --color-surface: #fffaf4;
+  --color-surface-alt: #f7efe3;
+  --color-surface-overlay: rgba(255, 250, 244, 0.94);
+  --color-surface-overlay-strong: rgba(248, 241, 230, 0.92);
+  --color-page: #f1e6d7;
+  --color-border: #dcc8af;
+  --color-border-strong: #c7ab88;
+  --color-divider: #e8dac7;
+  --color-chip-bg: #f0dfc7;
+  --color-chip-text: #7f522f;
+  --color-selected: #f8ede0;
+  --color-nav-hover: #f2e2cf;
+  --gradient-app:
+    radial-gradient(circle at top left, rgba(183, 121, 69, 0.18), transparent 28%),
+    linear-gradient(180deg, #fffaf4 0%, #f1e6d7 100%);
+  --gradient-login:
+    radial-gradient(circle at top left, rgba(183, 121, 69, 0.22), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(240, 207, 162, 0.22), transparent 24%),
+    linear-gradient(180deg, #fff9f1 0%, #efe1cb 100%);
+}

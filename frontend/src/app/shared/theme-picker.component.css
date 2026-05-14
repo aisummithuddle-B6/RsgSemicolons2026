@@ -1,0 +1,22 @@
+.theme-picker {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: var(--font-size-small);
+  color: var(--color-text-muted);
+}
+
+.theme-picker span {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: var(--font-size-label);
+  font-weight: 700;
+}
+
+.theme-picker select {
+  border: var(--border-width) solid var(--color-border-strong);
+  border-radius: var(--radius-small);
+  padding: 10px 12px;
+  color: var(--color-text);
+  background: var(--color-surface);
+}

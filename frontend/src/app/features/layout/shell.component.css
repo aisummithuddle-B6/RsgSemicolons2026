@@ -1,0 +1,110 @@
+.shell {
+  display: grid;
+  grid-template-columns: 260px 1fr;
+  min-height: 100vh;
+  background: var(--gradient-app);
+}
+
+.sidebar {
+  padding: 24px 18px;
+  border-right: var(--border-width) solid var(--color-border);
+  background: var(--color-surface-overlay);
+  backdrop-filter: var(--blur-overlay);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.brand h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  letter-spacing: 0.05em;
+}
+
+.brand p {
+  margin: 6px 0 0;
+  color: var(--color-text-subtle);
+}
+
+.tenant-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 14px;
+  border: var(--border-width) solid var(--color-border);
+  border-radius: var(--radius-medium);
+  background: var(--color-surface-alt);
+}
+
+.tenant-card small {
+  color: var(--color-text-muted);
+}
+
+.nav {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.nav-link {
+  color: var(--color-text);
+  text-decoration: none;
+  padding: 12px 14px;
+  border-radius: var(--radius-small);
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-link::before {
+  font-size: 0.95rem;
+}
+
+.nav-link[href$='/workspace']::before {
+  content: var(--icon-workspace);
+}
+
+.nav-link[href$='/dashboard']::before {
+  content: var(--icon-dashboard);
+}
+
+.nav-link[href$='/users']::before {
+  content: var(--icon-users);
+}
+
+.nav-link[href$='/roles']::before {
+  content: var(--icon-roles);
+}
+
+.nav-link.active,
+.nav-link:hover {
+  background: var(--color-nav-hover);
+  color: var(--color-accent);
+}
+
+.logout {
+  margin-top: auto;
+  border: none;
+  border-radius: var(--radius-small);
+  padding: 12px 14px;
+  background: var(--color-accent-strong);
+  color: var(--color-on-accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.content {
+  padding: 28px;
+}
+
+@media (max-width: 900px) {
+  .shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    border-right: none;
+    border-bottom: var(--border-width) solid var(--color-border);
+  }
+}

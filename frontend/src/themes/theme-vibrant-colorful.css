@@ -1,0 +1,32 @@
+:root[data-theme="vibrant-colorful"] {
+  --font-family-base: "Trebuchet MS", "Segoe UI", sans-serif;
+  --font-family-heading: "Trebuchet MS", "Segoe UI", sans-serif;
+  --color-text: #27184b;
+  --color-text-muted: #6a5f87;
+  --color-text-subtle: #52476f;
+  --color-accent: #ff5f6d;
+  --color-accent-strong: #d94856;
+  --color-on-accent: #ffffff;
+  --color-danger: #bf1238;
+  --color-surface: #fff9fb;
+  --color-surface-alt: #fff1f5;
+  --color-surface-overlay: rgba(255, 249, 251, 0.93);
+  --color-surface-overlay-strong: rgba(255, 244, 248, 0.9);
+  --color-page: #fff7ed;
+  --color-border: #f2c8d5;
+  --color-border-strong: #eaa9be;
+  --color-divider: #f7d8e1;
+  --color-chip-bg: #ffe4ea;
+  --color-chip-text: #a61e4d;
+  --color-selected: #fff0f4;
+  --color-nav-hover: #ffe3ea;
+  --gradient-app:
+    radial-gradient(circle at top left, rgba(255, 95, 109, 0.24), transparent 30%),
+    radial-gradient(circle at bottom right, rgba(255, 195, 113, 0.24), transparent 28%),
+    linear-gradient(180deg, #fff9fb 0%, #fff3e6 100%);
+  --gradient-login:
+    radial-gradient(circle at top left, rgba(255, 95, 109, 0.28), transparent 34%),
+    radial-gradient(circle at bottom right, rgba(255, 195, 113, 0.28), transparent 26%),
+    linear-gradient(180deg, #fff9fb 0%, #fff1d9 100%);
+  --shadow-panel: 0 18px 46px rgba(191, 36, 84, 0.1);
+}
